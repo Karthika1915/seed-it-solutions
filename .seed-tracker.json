@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T14:36:05.940Z",
+  "lastSynced": "2026-12-16T14:49:36.087Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -205,6 +205,27 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T14:36:05.940Z"
+    },
+    "Q4113": {
+      "questionId": "Q4113",
+      "title": "Print factorial",
+      "slug": "print-factorial",
+      "category": "Math",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "CCD",
+      "tags": [
+        "Factorial",
+        "BigInteger",
+        "Do-while loop",
+        "Control Flow"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Math/Q4113-print-factorial",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T14:49:36.087Z"
     }
   },
   "projects": {}
