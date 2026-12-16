@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T05:00:19.623Z",
+  "lastSynced": "2026-12-16T13:15:56.064Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -53,6 +53,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T05:00:19.361Z"
+    },
+    "Q0.11": {
+      "questionId": "Q0.11",
+      "title": "Sum of Two Integers",
+      "slug": "basic-level-0-datatypes-11",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.11-sum-of-two-integers",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T13:15:56.064Z"
     }
   },
   "projects": {}
