@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T15:17:09.098Z",
+  "lastSynced": "2026-12-16T15:25:45.904Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -264,6 +264,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T15:17:09.098Z"
+    },
+    "Q0.27": {
+      "questionId": "Q0.27",
+      "title": "Scan Letters Only",
+      "slug": "basic-level-1-datatypes-6-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.27-scan-letters-only",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T15:25:45.904Z"
     }
   },
   "projects": {}
