@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T14:49:36.087Z",
+  "lastSynced": "2026-12-16T15:06:59.400Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -226,6 +226,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T14:49:36.087Z"
+    },
+    "Q0.181": {
+      "questionId": "Q0.181",
+      "title": "Check Palindrome Number",
+      "slug": "basic-level-1-number-crunching-10",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.181-check-palindrome-number",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T15:06:59.400Z"
     }
   },
   "projects": {}
