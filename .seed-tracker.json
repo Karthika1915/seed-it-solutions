@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T13:20:26.448Z",
+  "lastSynced": "2026-12-16T13:31:32.865Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -91,6 +91,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T13:20:26.448Z"
+    },
+    "Q0.13": {
+      "questionId": "Q0.13",
+      "title": "Area of a Circle",
+      "slug": "basic-level-0-datatypes-13",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.13-area-of-a-circle",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T13:31:32.865Z"
     }
   },
   "projects": {}
