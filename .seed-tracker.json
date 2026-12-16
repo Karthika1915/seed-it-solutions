@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T14:25:56.945Z",
+  "lastSynced": "2026-12-16T14:32:22.890Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -167,6 +167,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T14:25:56.945Z"
+    },
+    "Q0.28": {
+      "questionId": "Q0.28",
+      "title": "Maximum of Three Numbers using Ternary",
+      "slug": "basic-level-1-datatypes-8",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.28-maximum-of-three-numbers-using-ternary",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T14:32:22.890Z"
     }
   },
   "projects": {}
