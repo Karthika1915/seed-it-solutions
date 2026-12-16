@@ -4,24 +4,25 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-16%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-12-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-17%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-13-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 12 | Math, Strings |
+| **Level 1** | 13 | Math, Strings |
 | **Topic Practice** | 4 | General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 13 solutions
+- **JAVA**: 14 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-16 | [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) |
 | 2026-12-16 | [Q0.27 - Scan Letters Only](./Problems/Level-1/Math/Q0.27-scan-letters-only) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.27-scan-letters-only) |
 | 2026-12-16 | [Q0.260 - Check String Palindrome](./Problems/Level-1/Strings/Q0.260-check-string-palindrome) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.260-check-string-palindrome) |
 | 2026-12-16 | [Q0.181 - Check Palindrome Number](./Problems/Level-1/Math/Q0.181-check-palindrome-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.181-check-palindrome-number) |
@@ -42,15 +43,16 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (12 Problems)</b></summary>
+<summary><b>Level 1 (13 Problems)</b></summary>
 
-#### Math (11)
+#### Math (12)
 
 - [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) — `Beginner` (java)
 - [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) — `Beginner` (java)
 - [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) — `Beginner` (java)
 - [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) — `Beginner` (java)
 - [Q0.13 - Area of a Circle](./Problems/Level-1/Math/Q0.13-area-of-a-circle) — `Beginner` (java)
+- [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) — `Beginner` (java)
 - [Q0.27 - Scan Letters Only](./Problems/Level-1/Math/Q0.27-scan-letters-only) — `Beginner` (java)
 - [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/Math/Q0.28-maximum-of-three-numbers-using-ternary) — `Beginner` (java)
 - [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) — `Beginner` (java)
