@@ -1,31 +1,51 @@
-# ⚡ SEED-IT Problem Solving Portfolio
+# SEED-IT Problem Solving Portfolio
 
-Automated problem solving repository and day-to-day coding tracks powered by [SEED-IT Platform](https://seed-it.com).
+Automated problem solving portfolio & level-by-level algorithmic tracks synced from [SEED-IT Platform](https://seed-it.com).
 
-## 📊 Progress & Statistics
+## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-3%20Problems-blue?style=for-the-badge&logo=codeforces) ![Easy](https://img.shields.io/badge/Easy-0-brightgreen?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-4%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
-### 💻 Languages Breakdown
+## Progress by Level
+
+| Level / Track | Solved Problems | Categories Covered |
+| :--- | :---: | :--- |
+| **Level 1** | 1 | Math |
+| **Topic Practice** | 3 | General |
+
+### Languages Breakdown
 
 - **PYTHON3**: 3 solutions
+- **JAVA**: 1 solution
 
-## 📅 Recent Activity (Day-to-Day Solving Log)
+## Recent Activity
 
-| Date | Problem | Category | Difficulty | Languages | Folder |
-| :--- | :--- | :--- | :---: | :---: | :---: |
-| 2026-09-28 | [Q0.145 - Basic_Level_0_Arrays_3](./Problems/general/q0-145-basic-level-0-arrays-3) | General | `Medium` | python3 | [View](./Problems/general/q0-145-basic-level-0-arrays-3) |
-| 2026-09-28 | [Q0.144 - Basic_Level_0_Arrays_2](./Problems/general/q0-144-basic-level-0-arrays-2) | General | `Medium` | python3 | [View](./Problems/general/q0-144-basic-level-0-arrays-2) |
-| 2026-09-28 | [Q0.143 - Basic_Level_0_Arrays_1](./Problems/general/q0-143-basic-level-0-arrays-1) | General | `Medium` | python3 | [View](./Problems/general/q0-143-basic-level-0-arrays-1) |
+| Date | Problem | Level | Category | Difficulty | Languages | Solution |
+| :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-16 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
+| 2026-09-28 | [Q0.145 - Basic_Level_0_Arrays_3](./Problems/general/q0-145-basic-level-0-arrays-3) | Topic Practice | General | `Medium` | python3 | [View](./Problems/general/q0-145-basic-level-0-arrays-3) |
+| 2026-09-28 | [Q0.144 - Basic_Level_0_Arrays_2](./Problems/general/q0-144-basic-level-0-arrays-2) | Topic Practice | General | `Medium` | python3 | [View](./Problems/general/q0-144-basic-level-0-arrays-2) |
+| 2026-09-28 | [Q0.143 - Basic_Level_0_Arrays_1](./Problems/general/q0-143-basic-level-0-arrays-1) | Topic Practice | General | `Medium` | python3 | [View](./Problems/general/q0-143-basic-level-0-arrays-1) |
 
-## 📂 Problem Index by Topic
+## Problem Index by Level & Category
 
-<details>
-<summary><b>📁 General (3 Problems)</b></summary>
+<details open>
+<summary><b>Level 1 (1 Problem)</b></summary>
 
-- [Q0.145 - Basic_Level_0_Arrays_3](./Problems/general/q0-145-basic-level-0-arrays-3) — `Medium`
-- [Q0.144 - Basic_Level_0_Arrays_2](./Problems/general/q0-144-basic-level-0-arrays-2) — `Medium`
-- [Q0.143 - Basic_Level_0_Arrays_1](./Problems/general/q0-143-basic-level-0-arrays-1) — `Medium`
+#### Math (1)
+
+- [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) — `Beginner` (java)
+
+</details>
+
+<details open>
+<summary><b>Topic Practice (3 Problems)</b></summary>
+
+#### General (3)
+
+- [Q0.143 - Basic_Level_0_Arrays_1](./Problems/general/q0-143-basic-level-0-arrays-1) — `Medium` (python3)
+- [Q0.144 - Basic_Level_0_Arrays_2](./Problems/general/q0-144-basic-level-0-arrays-2) — `Medium` (python3)
+- [Q0.145 - Basic_Level_0_Arrays_3](./Problems/general/q0-145-basic-level-0-arrays-3) — `Medium` (python3)
 
 </details>
 
