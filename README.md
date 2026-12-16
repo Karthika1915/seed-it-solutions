@@ -4,24 +4,25 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-14%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-10-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-15%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-11-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 10 | Math |
+| **Level 1** | 11 | Math, Strings |
 | **Topic Practice** | 4 | General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 11 solutions
+- **JAVA**: 12 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-16 | [Q0.260 - Check String Palindrome](./Problems/Level-1/Strings/Q0.260-check-string-palindrome) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.260-check-string-palindrome) |
 | 2026-12-16 | [Q0.181 - Check Palindrome Number](./Problems/Level-1/Math/Q0.181-check-palindrome-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.181-check-palindrome-number) |
 | 2026-12-16 | [Q4113 - Print factorial](./Problems/Topic-Practice/Math/Q4113-print-factorial) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q4113-print-factorial) |
 | 2026-12-16 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) |
@@ -40,7 +41,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (10 Problems)</b></summary>
+<summary><b>Level 1 (11 Problems)</b></summary>
 
 #### Math (10)
 
@@ -54,6 +55,10 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.30 - Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) — `Beginner` (java)
 - [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/Math/Q0.32-odd-or-even-parity-check) — `Beginner` (java)
 - [Q0.181 - Check Palindrome Number](./Problems/Level-1/Math/Q0.181-check-palindrome-number) — `Beginner` (java)
+
+#### Strings (1)
+
+- [Q0.260 - Check String Palindrome](./Problems/Level-1/Strings/Q0.260-check-string-palindrome) — `Beginner` (java)
 
 </details>
 
