@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-16T13:32:15.676Z",
+  "lastSynced": "2026-12-16T13:35:54.791Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -110,6 +110,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-16T13:32:15.676Z"
+    },
+    "Q0.32": {
+      "questionId": "Q0.32",
+      "title": "Odd or Even Parity Check",
+      "slug": "basic-level-0-conditional-statements-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.32-odd-or-even-parity-check",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-16T13:35:54.791Z"
     }
   },
   "projects": {}
