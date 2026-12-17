@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T05:15:02.813Z",
+  "lastSynced": "2026-12-17T05:19:35.774Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -644,6 +644,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T05:15:02.813Z"
+    },
+    "Q0.18": {
+      "questionId": "Q0.18",
+      "title": "Format Float with Variable Precision",
+      "slug": "basic-level-0-datatypes-18",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.18-format-float-with-variable-precision",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T05:19:35.774Z"
     }
   },
   "projects": {}
