@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T04:20:59.815Z",
+  "lastSynced": "2026-12-17T04:23:26.956Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -454,6 +454,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T04:20:59.815Z"
+    },
+    "Q0.2": {
+      "questionId": "Q0.2",
+      "title": "Print Newline Escape Sequence",
+      "slug": "basic-level-0-datatypes-2",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.2-print-newline-escape-sequence",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T04:23:26.956Z"
     }
   },
   "projects": {}

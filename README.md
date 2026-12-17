@@ -4,24 +4,25 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-25%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-21-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-26%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-22-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 21 | Math, Strings |
+| **Level 1** | 22 | Math, Strings |
 | **Topic Practice** | 4 | General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 22 solutions
+- **JAVA**: 23 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-17 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) |
 | 2026-12-17 | [Q0.42 - Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.42-student-grade-calculator) |
 | 2026-12-17 | [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) |
@@ -46,15 +47,15 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
 | 2026-09-28 | [Q0.145 - Basic_Level_0_Arrays_3](./Problems/general/q0-145-basic-level-0-arrays-3) | Topic Practice | General | `Medium` | python3 | [View](./Problems/general/q0-145-basic-level-0-arrays-3) |
 | 2026-09-28 | [Q0.144 - Basic_Level_0_Arrays_2](./Problems/general/q0-144-basic-level-0-arrays-2) | Topic Practice | General | `Medium` | python3 | [View](./Problems/general/q0-144-basic-level-0-arrays-2) |
-| 2026-09-28 | [Q0.143 - Basic_Level_0_Arrays_1](./Problems/general/q0-143-basic-level-0-arrays-1) | Topic Practice | General | `Medium` | python3 | [View](./Problems/general/q0-143-basic-level-0-arrays-1) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (21 Problems)</b></summary>
+<summary><b>Level 1 (22 Problems)</b></summary>
 
-#### Math (20)
+#### Math (21)
 
+- [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) — `Beginner` (java)
 - [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) — `Beginner` (java)
 - [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) — `Beginner` (java)
