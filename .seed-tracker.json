@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T04:39:53.166Z",
+  "lastSynced": "2026-12-17T04:44:37.026Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -549,6 +549,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T04:39:53.166Z"
+    },
+    "Q0.15": {
+      "questionId": "Q0.15",
+      "title": "Float to Integer Truncation",
+      "slug": "basic-level-0-datatypes-15",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.15-float-to-integer-truncation",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T04:44:37.026Z"
     }
   },
   "projects": {}
