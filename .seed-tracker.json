@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T05:33:43.558Z",
+  "lastSynced": "2026-12-17T05:35:42.650Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -720,6 +720,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T05:33:43.558Z"
+    },
+    "Q0.50": {
+      "questionId": "Q0.50",
+      "title": "Print 1 to N Using Goto",
+      "slug": "basic-level-1-conditional-statements-9",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T05:35:42.650Z"
     }
   },
   "projects": {}
