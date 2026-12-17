@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T03:42:52.015Z",
+  "lastSynced": "2026-12-17T03:46:51.602Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -397,6 +397,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T03:42:52.015Z"
+    },
+    "Q0.34": {
+      "questionId": "Q0.34",
+      "title": "Check Positive, Negative, or Zero",
+      "slug": "basic-level-0-conditional-statements-3",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T03:46:51.602Z"
     }
   },
   "projects": {}
