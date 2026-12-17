@@ -4,24 +4,25 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-37%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-33-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-38%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-34-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 33 | Math, Strings |
+| **Level 1** | 34 | Math, Strings |
 | **Topic Practice** | 4 | General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 34 solutions
+- **JAVA**: 35 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/Math/Q0.20-print-newline-escape-literal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.20-print-newline-escape-literal) |
 | 2026-12-17 | [Q0.19 - Print Single Percent Sign](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) |
 | 2026-12-17 | [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/Math/Q0.18-format-float-with-variable-precision) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.18-format-float-with-variable-precision) |
 | 2026-12-17 | [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal) |
@@ -46,14 +47,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q0.27 - Scan Letters Only](./Problems/Level-1/Math/Q0.27-scan-letters-only) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.27-scan-letters-only) |
 | 2026-12-16 | [Q0.260 - Check String Palindrome](./Problems/Level-1/Strings/Q0.260-check-string-palindrome) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.260-check-string-palindrome) |
 | 2026-12-16 | [Q0.181 - Check Palindrome Number](./Problems/Level-1/Math/Q0.181-check-palindrome-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.181-check-palindrome-number) |
-| 2026-12-16 | [Q4113 - Print factorial](./Problems/Topic-Practice/Math/Q4113-print-factorial) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q4113-print-factorial) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (33 Problems)</b></summary>
+<summary><b>Level 1 (34 Problems)</b></summary>
 
-#### Math (32)
+#### Math (33)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (java)
@@ -71,6 +71,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal) — `Beginner` (java)
 - [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/Math/Q0.18-format-float-with-variable-precision) — `Beginner` (java)
 - [Q0.19 - Print Single Percent Sign](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) — `Beginner` (java)
+- [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/Math/Q0.20-print-newline-escape-literal) — `Beginner` (java)
 - [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) — `Beginner` (java)
 - [Q0.25 - Scan String and Calculate Length](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) — `Beginner` (java)
 - [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) — `Beginner` (java)

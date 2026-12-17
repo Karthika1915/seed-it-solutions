@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T05:22:24.802Z",
+  "lastSynced": "2026-12-17T05:23:52.399Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -682,6 +682,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T05:22:24.802Z"
+    },
+    "Q0.20": {
+      "questionId": "Q0.20",
+      "title": "Print Newline Escape Literal",
+      "slug": "basic-level-0-datatypes-19-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.20-print-newline-escape-literal",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T05:23:52.399Z"
     }
   },
   "projects": {}
