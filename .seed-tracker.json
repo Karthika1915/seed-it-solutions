@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T04:49:04.735Z",
+  "lastSynced": "2026-12-17T04:53:33.940Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -587,6 +587,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T04:49:04.735Z"
+    },
+    "Q0.33": {
+      "questionId": "Q0.33",
+      "title": "Check if Two Numbers are Equal",
+      "slug": "basic-level-0-conditional-statements-2",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T04:53:33.940Z"
     }
   },
   "projects": {}
