@@ -4,24 +4,25 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-38%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-34-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-39%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-35-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 34 | Math, Strings |
+| **Level 1** | 35 | Math, Strings |
 | **Topic Practice** | 4 | General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 35 solutions
+- **JAVA**: 36 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.57 - Print Odd Numbers from 1 to N](./Problems/Level-1/Math/Q0.57-print-odd-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.57-print-odd-numbers-from-1-to-n) |
 | 2026-12-17 | [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/Math/Q0.20-print-newline-escape-literal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.20-print-newline-escape-literal) |
 | 2026-12-17 | [Q0.19 - Print Single Percent Sign](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) |
 | 2026-12-17 | [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/Math/Q0.18-format-float-with-variable-precision) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.18-format-float-with-variable-precision) |
@@ -46,14 +47,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) |
 | 2026-12-16 | [Q0.27 - Scan Letters Only](./Problems/Level-1/Math/Q0.27-scan-letters-only) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.27-scan-letters-only) |
 | 2026-12-16 | [Q0.260 - Check String Palindrome](./Problems/Level-1/Strings/Q0.260-check-string-palindrome) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.260-check-string-palindrome) |
-| 2026-12-16 | [Q0.181 - Check Palindrome Number](./Problems/Level-1/Math/Q0.181-check-palindrome-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.181-check-palindrome-number) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (34 Problems)</b></summary>
+<summary><b>Level 1 (35 Problems)</b></summary>
 
-#### Math (33)
+#### Math (34)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (java)
@@ -87,6 +87,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.37 - Leap Year Checker](./Problems/Level-1/Math/Q0.37-leap-year-checker) — `Beginner` (java)
 - [Q0.42 - Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) — `Beginner` (java)
 - [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) — `Beginner` (java)
+- [Q0.57 - Print Odd Numbers from 1 to N](./Problems/Level-1/Math/Q0.57-print-odd-numbers-from-1-to-n) — `Beginner` (java)
 - [Q0.181 - Check Palindrome Number](./Problems/Level-1/Math/Q0.181-check-palindrome-number) — `Beginner` (java)
 
 #### Strings (1)
