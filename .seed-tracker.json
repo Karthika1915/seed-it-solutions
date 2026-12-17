@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T05:19:35.774Z",
+  "lastSynced": "2026-12-17T05:22:24.802Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -663,6 +663,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T05:19:35.774Z"
+    },
+    "Q0.19": {
+      "questionId": "Q0.19",
+      "title": "Print Single Percent Sign",
+      "slug": "basic-level-0-datatypes-18-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.19-print-single-percent-sign",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T05:22:24.802Z"
     }
   },
   "projects": {}
