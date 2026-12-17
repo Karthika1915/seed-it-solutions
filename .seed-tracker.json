@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T04:24:57.915Z",
+  "lastSynced": "2026-12-17T04:26:30.075Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -492,6 +492,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T04:24:57.915Z"
+    },
+    "Q0.4": {
+      "questionId": "Q0.4",
+      "title": "Print Literal Backslash",
+      "slug": "basic-level-0-datatypes-4",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T04:26:30.075Z"
     }
   },
   "projects": {}
