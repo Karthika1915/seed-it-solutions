@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T04:33:23.866Z",
+  "lastSynced": "2026-12-17T04:39:53.166Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -530,6 +530,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T04:33:23.866Z"
+    },
+    "Q0.7": {
+      "questionId": "Q0.7",
+      "title": "Print Float with 3 Decimals",
+      "slug": "basic-level-0-datatypes-7",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.7-print-float-with-3-decimals",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T04:39:53.166Z"
     }
   },
   "projects": {}
