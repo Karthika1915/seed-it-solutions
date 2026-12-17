@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T05:42:19.607Z",
+  "lastSynced": "2026-12-17T05:44:24.695Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -796,6 +796,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T05:42:19.607Z"
+    },
+    "Q0.54": {
+      "questionId": "Q0.54",
+      "title": "Sum of Numbers from 1 to N",
+      "slug": "basic-level-0-looping-3",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T05:44:24.695Z"
     }
   },
   "projects": {}
