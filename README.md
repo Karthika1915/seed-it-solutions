@@ -4,24 +4,25 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-46%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-42-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-47%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-43-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 42 | Math, Strings |
+| **Level 1** | 43 | Math, Strings |
 | **Topic Practice** | 4 | General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 43 solutions
+- **JAVA**: 44 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.65 - Print Lowercase Alphabet N Times](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) |
 | 2026-12-17 | [Q0.64 - Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) |
 | 2026-12-17 | [Q0.58 - Print Even Numbers in Given Range](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) |
 | 2026-12-17 | [Q0.54 - Sum of Numbers from 1 to N](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) |
@@ -46,14 +47,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) |
 | 2026-12-17 | [Q0.42 - Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.42-student-grade-calculator) |
 | 2026-12-17 | [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) |
-| 2026-12-17 | [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (42 Problems)</b></summary>
+<summary><b>Level 1 (43 Problems)</b></summary>
 
-#### Math (41)
+#### Math (42)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (java)
@@ -95,6 +95,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.57 - Print Odd Numbers from 1 to N](./Problems/Level-1/Math/Q0.57-print-odd-numbers-from-1-to-n) — `Beginner` (java)
 - [Q0.58 - Print Even Numbers in Given Range](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) — `Beginner` (java)
 - [Q0.64 - Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) — `Beginner` (java)
+- [Q0.65 - Print Lowercase Alphabet N Times](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) — `Beginner` (java)
 - [Q0.181 - Check Palindrome Number](./Problems/Level-1/Math/Q0.181-check-palindrome-number) — `Beginner` (java)
 
 #### Strings (1)
