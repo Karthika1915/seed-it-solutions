@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T03:26:26.717Z",
+  "lastSynced": "2026-12-17T03:42:52.015Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -378,6 +378,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T03:26:26.717Z"
+    },
+    "Q0.26": {
+      "questionId": "Q0.26",
+      "title": "Scan String Until Lowercase Letter",
+      "slug": "basic-level-1-datatypes-6",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T03:42:52.015Z"
     }
   },
   "projects": {}
