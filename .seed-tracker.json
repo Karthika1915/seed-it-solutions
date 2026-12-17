@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T04:53:33.940Z",
+  "lastSynced": "2026-12-17T05:08:54.218Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -606,6 +606,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T04:53:33.940Z"
+    },
+    "Q0.43": {
+      "questionId": "Q0.43",
+      "title": "Student Pass or Fail Status",
+      "slug": "basic-level-1-conditional-statements-2",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.43-student-pass-or-fail-status",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T05:08:54.218Z"
     }
   },
   "projects": {}
