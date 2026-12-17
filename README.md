@@ -4,24 +4,25 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-20%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-16-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-21%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-17-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 16 | Math, Strings |
+| **Level 1** | 17 | Math, Strings |
 | **Topic Practice** | 4 | General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 17 solutions
+- **JAVA**: 18 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.35 - Check Divisibility by 3](./Problems/Level-1/Math/Q0.35-check-divisibility-by-3) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.35-check-divisibility-by-3) |
 | 2026-12-17 | [Q0.36 - Divisibility by 3 and 5 (Hi-Hello)](./Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello) |
 | 2026-12-17 | [Q0.37 - Leap Year Checker](./Problems/Level-1/Math/Q0.37-leap-year-checker) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.37-leap-year-checker) |
 | 2026-12-17 | [Q0.25 - Scan String and Calculate Length](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) |
@@ -46,9 +47,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (16 Problems)</b></summary>
+<summary><b>Level 1 (17 Problems)</b></summary>
 
-#### Math (15)
+#### Math (16)
 
 - [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) — `Beginner` (java)
 - [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) — `Beginner` (java)
@@ -62,6 +63,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) — `Beginner` (java)
 - [Q0.30 - Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) — `Beginner` (java)
 - [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/Math/Q0.32-odd-or-even-parity-check) — `Beginner` (java)
+- [Q0.35 - Check Divisibility by 3](./Problems/Level-1/Math/Q0.35-check-divisibility-by-3) — `Beginner` (java)
 - [Q0.36 - Divisibility by 3 and 5 (Hi-Hello)](./Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello) — `Beginner` (java)
 - [Q0.37 - Leap Year Checker](./Problems/Level-1/Math/Q0.37-leap-year-checker) — `Beginner` (java)
 - [Q0.181 - Check Palindrome Number](./Problems/Level-1/Math/Q0.181-check-palindrome-number) — `Beginner` (java)

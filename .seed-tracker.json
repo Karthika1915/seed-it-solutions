@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T03:19:20.741Z",
+  "lastSynced": "2026-12-17T03:26:26.717Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -359,6 +359,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T03:19:20.741Z"
+    },
+    "Q0.35": {
+      "questionId": "Q0.35",
+      "title": "Check Divisibility by 3",
+      "slug": "basic-level-0-conditional-statements-4",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.35-check-divisibility-by-3",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T03:26:26.717Z"
     }
   },
   "projects": {}
