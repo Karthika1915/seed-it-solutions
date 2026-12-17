@@ -4,24 +4,25 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-34%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-30-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-35%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-31-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 30 | Math, Strings |
+| **Level 1** | 31 | Math, Strings |
 | **Topic Practice** | 4 | General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 31 solutions
+- **JAVA**: 32 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal) |
 | 2026-12-17 | [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) |
 | 2026-12-17 | [Q0.33 - Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) |
 | 2026-12-17 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) |
@@ -46,14 +47,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q4113 - Print factorial](./Problems/Topic-Practice/Math/Q4113-print-factorial) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q4113-print-factorial) |
 | 2026-12-16 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) |
 | 2026-12-16 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/Math/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.28-maximum-of-three-numbers-using-ternary) |
-| 2026-12-16 | [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.29-sort-three-integers) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (30 Problems)</b></summary>
+<summary><b>Level 1 (31 Problems)</b></summary>
 
-#### Math (29)
+#### Math (30)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (java)
@@ -68,6 +68,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) — `Beginner` (java)
 - [Q0.15 - Float to Integer Truncation](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) — `Beginner` (java)
 - [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) — `Beginner` (java)
+- [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal) — `Beginner` (java)
 - [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) — `Beginner` (java)
 - [Q0.25 - Scan String and Calculate Length](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) — `Beginner` (java)
 - [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) — `Beginner` (java)

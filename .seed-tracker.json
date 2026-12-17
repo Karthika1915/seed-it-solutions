@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T05:08:54.218Z",
+  "lastSynced": "2026-12-17T05:15:02.813Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -625,6 +625,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T05:08:54.218Z"
+    },
+    "Q0.17": {
+      "questionId": "Q0.17",
+      "title": "Octal or Hexadecimal to Decimal",
+      "slug": "basic-level-0-datatypes-17",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T05:15:02.813Z"
     }
   },
   "projects": {}
