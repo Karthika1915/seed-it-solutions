@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T03:09:18.335Z",
+  "lastSynced": "2026-12-17T03:19:20.741Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -340,6 +340,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T03:09:18.335Z"
+    },
+    "Q0.36": {
+      "questionId": "Q0.36",
+      "title": "Divisibility by 3 and 5 (Hi-Hello)",
+      "slug": "basic-level-0-conditional-statements-5",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T03:19:20.741Z"
     }
   },
   "projects": {}
