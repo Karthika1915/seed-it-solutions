@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T04:26:30.075Z",
+  "lastSynced": "2026-12-17T04:33:23.866Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -511,6 +511,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T04:26:30.075Z"
+    },
+    "Q0.6": {
+      "questionId": "Q0.6",
+      "title": "Read and Print Character",
+      "slug": "basic-level-0-datatypes-6",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.6-read-and-print-character",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T04:33:23.866Z"
     }
   },
   "projects": {}
