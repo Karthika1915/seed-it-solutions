@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T04:23:26.956Z",
+  "lastSynced": "2026-12-17T04:24:57.915Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -473,6 +473,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T04:23:26.956Z"
+    },
+    "Q0.3": {
+      "questionId": "Q0.3",
+      "title": "Print Percent Symbols",
+      "slug": "basic-level-0-datatypes-3",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.3-print-percent-symbols",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-17T04:24:57.915Z"
     }
   },
   "projects": {}
