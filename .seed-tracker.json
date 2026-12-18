@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T11:33:08.282Z",
+  "lastSynced": "2026-12-18T11:44:15.453Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -929,6 +929,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T11:33:08.282Z"
+    },
+    "Q0.48": {
+      "questionId": "Q0.48",
+      "title": "Simple Arithmetic Expression Evaluator",
+      "slug": "basic-level-1-conditional-statements-7",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T11:44:15.453Z"
     }
   },
   "projects": {}
