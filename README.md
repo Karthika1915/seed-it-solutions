@@ -4,24 +4,25 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-56%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-52-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-57%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-53-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 52 | Math, Strings |
+| **Level 1** | 53 | Math, Strings |
 | **Topic Practice** | 4 | General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 53 solutions
+- **JAVA**: 54 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) |
 | 2026-12-18 | [Q0.31 - Decimal to Octal and Hexadecimal](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) |
 | 2026-12-18 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation) |
 | 2026-12-18 | [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) |
@@ -46,14 +47,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal) |
 | 2026-12-17 | [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) |
 | 2026-12-17 | [Q0.33 - Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) |
-| 2026-12-17 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (52 Problems)</b></summary>
+<summary><b>Level 1 (53 Problems)</b></summary>
 
-#### Math (51)
+#### Math (52)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (java)
@@ -74,6 +74,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.20 - Print Newline Escape Literal](./Problems/Level-1/Math/Q0.20-print-newline-escape-literal) — `Beginner` (java)
 - [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) — `Beginner` (java)
 - [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation) — `Beginner` (java)
+- [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) — `Beginner` (java)
 - [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) — `Beginner` (java)
 - [Q0.25 - Scan String and Calculate Length](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) — `Beginner` (java)
 - [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) — `Beginner` (java)

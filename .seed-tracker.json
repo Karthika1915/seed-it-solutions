@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T12:09:04.228Z",
+  "lastSynced": "2026-12-18T12:12:03.240Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1043,6 +1043,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T12:09:04.228Z"
+    },
+    "Q0.23": {
+      "questionId": "Q0.23",
+      "title": "Size of Integer in Bytes",
+      "slug": "basic-level-1-datatypes-3",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T12:12:03.240Z"
     }
   },
   "projects": {}
