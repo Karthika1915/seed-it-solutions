@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T11:53:04.287Z",
+  "lastSynced": "2026-12-18T11:59:16.728Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -986,6 +986,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T11:53:04.287Z"
+    },
+    "Q0.21": {
+      "questionId": "Q0.21",
+      "title": "Format Two Numbers with Width Padding",
+      "slug": "basic-level-1-datatypes-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T11:59:16.728Z"
     }
   },
   "projects": {}
