@@ -4,24 +4,25 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-58%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-54-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-59%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-55-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 54 | Math, Strings |
+| **Level 1** | 55 | Math, Strings |
 | **Topic Practice** | 4 | General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 55 solutions
+- **JAVA**: 56 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.163 - Sum of Digits of a Number](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) |
 | 2026-12-18 | [Q0.60 - Multiplication Table](./Problems/Level-1/Math/Q0.60-multiplication-table) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.60-multiplication-table) |
 | 2026-12-18 | [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) |
 | 2026-12-18 | [Q0.31 - Decimal to Octal and Hexadecimal](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) |
@@ -46,14 +47,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.19 - Print Single Percent Sign](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) |
 | 2026-12-17 | [Q0.18 - Format Float with Variable Precision](./Problems/Level-1/Math/Q0.18-format-float-with-variable-precision) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.18-format-float-with-variable-precision) |
 | 2026-12-17 | [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.17-octal-or-hexadecimal-to-decimal) |
-| 2026-12-17 | [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (54 Problems)</b></summary>
+<summary><b>Level 1 (55 Problems)</b></summary>
 
-#### Math (53)
+#### Math (54)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (java)
@@ -107,6 +107,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.60 - Multiplication Table](./Problems/Level-1/Math/Q0.60-multiplication-table) — `Beginner` (java)
 - [Q0.64 - Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) — `Beginner` (java)
 - [Q0.65 - Print Lowercase Alphabet N Times](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) — `Beginner` (java)
+- [Q0.163 - Sum of Digits of a Number](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) — `Beginner` (java)
 - [Q0.181 - Check Palindrome Number](./Problems/Level-1/Math/Q0.181-check-palindrome-number) — `Beginner` (java)
 
 #### Strings (1)
