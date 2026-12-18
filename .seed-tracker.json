@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T11:59:16.728Z",
+  "lastSynced": "2026-12-18T12:03:16.491Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1005,6 +1005,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T11:59:16.728Z"
+    },
+    "Q0.22": {
+      "questionId": "Q0.22",
+      "title": "Print Float in Scientific Notation",
+      "slug": "basic-level-1-datatypes-2",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T12:03:16.491Z"
     }
   },
   "projects": {}
