@@ -4,24 +4,25 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-47%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-43-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-48%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-44-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 43 | Math, Strings |
+| **Level 1** | 44 | Math, Strings |
 | **Topic Practice** | 4 | General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 44 solutions
+- **JAVA**: 45 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.47 - Check Uppercase or Lowercase Letter](./Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter) |
 | 2026-12-17 | [Q0.65 - Print Lowercase Alphabet N Times](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) |
 | 2026-12-17 | [Q0.64 - Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) |
 | 2026-12-17 | [Q0.58 - Print Even Numbers in Given Range](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) |
@@ -46,14 +47,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-17 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) |
 | 2026-12-17 | [Q0.42 - Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.42-student-grade-calculator) |
-| 2026-12-17 | [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (43 Problems)</b></summary>
+<summary><b>Level 1 (44 Problems)</b></summary>
 
-#### Math (42)
+#### Math (43)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (java)
@@ -87,6 +87,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.37 - Leap Year Checker](./Problems/Level-1/Math/Q0.37-leap-year-checker) — `Beginner` (java)
 - [Q0.42 - Student Grade Calculator](./Problems/Level-1/Math/Q0.42-student-grade-calculator) — `Beginner` (java)
 - [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) — `Beginner` (java)
+- [Q0.47 - Check Uppercase or Lowercase Letter](./Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter) — `Beginner` (java)
 - [Q0.50 - Print 1 to N Using Goto](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) — `Beginner` (java)
 - [Q0.51 - Check Odd or Even Without Arithmetic Operators](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) — `Beginner` (java)
 - [Q0.52 - Print Numbers from 1 to N](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) — `Beginner` (java)

@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-17T05:55:18.193Z",
+  "lastSynced": "2026-12-18T11:16:51.409Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -872,6 +872,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-17T05:55:18.193Z"
+    },
+    "Q0.47": {
+      "questionId": "Q0.47",
+      "title": "Check Uppercase or Lowercase Letter",
+      "slug": "basic-level-1-conditional-statements-6",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T11:16:51.409Z"
     }
   },
   "projects": {}
