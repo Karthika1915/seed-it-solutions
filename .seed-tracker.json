@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T11:44:15.453Z",
+  "lastSynced": "2026-12-18T11:49:57.457Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -948,6 +948,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T11:44:15.453Z"
+    },
+    "Q0.55": {
+      "questionId": "Q0.55",
+      "title": "Factorial of a Number",
+      "slug": "basic-level-0-looping-4",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.55-factorial-of-a-number",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T11:49:57.457Z"
     }
   },
   "projects": {}
