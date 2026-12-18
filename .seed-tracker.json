@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T12:47:23.114Z",
+  "lastSynced": "2026-12-18T12:52:48.886Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1119,6 +1119,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T12:47:23.114Z"
+    },
+    "Q0.230": {
+      "questionId": "Q0.230",
+      "title": "Count Odd and Even Elements in Array",
+      "slug": "basic-level-0-arrays-29",
+      "category": "Arrays",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Arrays/Q0.230-count-odd-and-even-elements-in-array",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T12:52:48.886Z"
     }
   },
   "projects": {}
