@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T12:23:24.607Z",
+  "lastSynced": "2026-12-18T12:47:23.114Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1100,6 +1100,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T12:23:24.607Z"
+    },
+    "Q0.180": {
+      "questionId": "Q0.180",
+      "title": "Reverse an Integer",
+      "slug": "basic-level-1-number-crunching-9",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.180-reverse-an-integer",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T12:47:23.114Z"
     }
   },
   "projects": {}
