@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T11:16:51.409Z",
+  "lastSynced": "2026-12-18T11:21:35.482Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -891,6 +891,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T11:16:51.409Z"
+    },
+    "Q0.45": {
+      "questionId": "Q0.45",
+      "title": "Check Vowel or Consonant",
+      "slug": "basic-level-1-conditional-statements-4",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.45-check-vowel-or-consonant",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T11:21:35.482Z"
     }
   },
   "projects": {}
