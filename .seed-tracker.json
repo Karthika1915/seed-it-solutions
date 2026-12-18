@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T12:12:03.240Z",
+  "lastSynced": "2026-12-18T12:17:32.359Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1062,6 +1062,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-18T12:12:03.240Z"
+    },
+    "Q0.60": {
+      "questionId": "Q0.60",
+      "title": "Multiplication Table",
+      "slug": "basic-level-0-looping-9",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.60-multiplication-table",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-18T12:17:32.359Z"
     }
   },
   "projects": {}
