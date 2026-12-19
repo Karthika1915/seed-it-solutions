@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-19T03:32:30.019Z",
+  "lastSynced": "2026-12-19T09:35:27.553Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1176,6 +1176,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-19T03:32:30.019Z"
+    },
+    "Q0.192": {
+      "questionId": "Q0.192",
+      "title": "Check Adam Number",
+      "slug": "basic-level-0-number-based-problem-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.192-check-adam-number",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-19T09:35:27.553Z"
     }
   },
   "projects": {}
