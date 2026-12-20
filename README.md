@@ -4,24 +4,26 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-66%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-62-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-67%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-62-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
 | **Level 1** | 61 | Arrays, Math, Strings |
+| **Level 2** | 1 | Math |
 | **Topic Practice** | 5 | Basics, General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 63 solutions
+- **JAVA**: 64 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-20 | [Q507 - Perfect Number Problem](./Problems/Level-2/Math/Q507-perfect-number-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q507-perfect-number-problem) |
 | 2026-12-20 | [Q291 - Niven Numbers](./Problems/Topic-Practice/Basics/Q291-niven-numbers) | Topic Practice | Basics | `Beginner` | java | [View](./Problems/Topic-Practice/Basics/Q291-niven-numbers) |
 | 2026-12-19 | [Q0.291 - Niven / Harshad Number Divisibility](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) |
 | 2026-12-19 | [Q0.192 - Check Adam Number](./Problems/Level-1/Math/Q0.192-check-adam-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.192-check-adam-number) |
@@ -46,7 +48,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.58 - Print Even Numbers in Given Range](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) |
 | 2026-12-17 | [Q0.54 - Sum of Numbers from 1 to N](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) |
 | 2026-12-17 | [Q0.53 - Print Numbers in Given Range](./Problems/Level-1/Math/Q0.53-print-numbers-in-given-range) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.53-print-numbers-in-given-range) |
-| 2026-12-17 | [Q0.52 - Print Numbers from 1 to N](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) |
 
 ## Problem Index by Level & Category
 
@@ -122,6 +123,15 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 #### Strings (1)
 
 - [Q0.260 - Check String Palindrome](./Problems/Level-1/Strings/Q0.260-check-string-palindrome) — `Beginner` (java)
+
+</details>
+
+<details open>
+<summary><b>Level 2 (1 Problem)</b></summary>
+
+#### Math (1)
+
+- [Q507 - Perfect Number Problem](./Problems/Level-2/Math/Q507-perfect-number-problem) — `Easy` (java)
 
 </details>
 

@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-20T03:21:41.107Z",
+  "lastSynced": "2026-12-20T03:27:24.950Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1232,6 +1232,24 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-20T03:21:41.107Z"
+    },
+    "Q507": {
+      "questionId": "Q507",
+      "title": "Perfect Number Problem",
+      "slug": "perfect-number",
+      "category": "Math",
+      "difficulty": "Easy",
+      "level": 2,
+      "qbCategory": "LCD",
+      "tags": [
+        "math"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-2/Math/Q507-perfect-number-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-20T03:27:24.950Z"
     }
   },
   "projects": {}
