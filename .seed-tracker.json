@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-20T03:44:37.651Z",
+  "lastSynced": "2026-12-20T04:02:06.134Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1268,6 +1268,27 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-20T03:44:37.651Z"
+    },
+    "Q4052": {
+      "questionId": "Q4052",
+      "title": "Armstrong Number",
+      "slug": "armstrong-number",
+      "category": "Math",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "CCD",
+      "tags": [
+        "Armstrong number",
+        "Digit manipulation",
+        "Power calculation",
+        "Mathematics"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Math/Q4052-armstrong-number",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-20T04:02:06.134Z"
     }
   },
   "projects": {}

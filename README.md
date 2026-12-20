@@ -4,7 +4,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-68%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-63-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-69%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-63-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-3-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
@@ -12,17 +12,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | :--- | :---: | :--- |
 | **Level 1** | 62 | Arrays, Math, Strings |
 | **Level 2** | 1 | Math |
-| **Topic Practice** | 5 | Basics, General, Math |
+| **Topic Practice** | 6 | Basics, General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 65 solutions
+- **JAVA**: 66 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-20 | [Q4052 - Armstrong Number](./Problems/Topic-Practice/Math/Q4052-armstrong-number) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q4052-armstrong-number) |
 | 2026-12-20 | [Q0.290 - Armstrong Number Check](./Problems/Level-1/Math/Q0.290-armstrong-number-check) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.290-armstrong-number-check) |
 | 2026-12-20 | [Q507 - Perfect Number Problem](./Problems/Level-2/Math/Q507-perfect-number-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q507-perfect-number-problem) |
 | 2026-12-20 | [Q291 - Niven Numbers](./Problems/Topic-Practice/Basics/Q291-niven-numbers) | Topic Practice | Basics | `Beginner` | java | [View](./Problems/Topic-Practice/Basics/Q291-niven-numbers) |
@@ -47,7 +48,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.65 - Print Lowercase Alphabet N Times](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) |
 | 2026-12-17 | [Q0.64 - Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) |
 | 2026-12-17 | [Q0.58 - Print Even Numbers in Given Range](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) |
-| 2026-12-17 | [Q0.54 - Sum of Numbers from 1 to N](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) |
 
 ## Problem Index by Level & Category
 
@@ -137,7 +137,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Topic Practice (5 Problems)</b></summary>
+<summary><b>Topic Practice (6 Problems)</b></summary>
 
 #### Basics (1)
 
@@ -149,8 +149,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.144 - Basic_Level_0_Arrays_2](./Problems/general/q0-144-basic-level-0-arrays-2) — `Medium` (python3)
 - [Q0.145 - Basic_Level_0_Arrays_3](./Problems/general/q0-145-basic-level-0-arrays-3) — `Medium` (python3)
 
-#### Math (1)
+#### Math (2)
 
+- [Q4052 - Armstrong Number](./Problems/Topic-Practice/Math/Q4052-armstrong-number) — `Easy` (java)
 - [Q4113 - Print factorial](./Problems/Topic-Practice/Math/Q4113-print-factorial) — `Easy` (java)
 
 </details>
