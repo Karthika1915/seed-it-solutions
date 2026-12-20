@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-19T09:54:32.095Z",
+  "lastSynced": "2026-12-20T03:21:41.107Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1213,6 +1213,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-19T09:54:32.095Z"
+    },
+    "Q291": {
+      "questionId": "Q291",
+      "title": "Niven Numbers",
+      "slug": "niven-numbers",
+      "category": "Basics",
+      "difficulty": "Beginner",
+      "level": null,
+      "qbCategory": "LCD",
+      "tags": [
+        "Conditional Statements",
+        "cprogram"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Basics/Q291-niven-numbers",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-20T03:21:41.107Z"
     }
   },
   "projects": {}

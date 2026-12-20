@@ -4,24 +4,25 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-65%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-61-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-66%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-62-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
 | **Level 1** | 61 | Arrays, Math, Strings |
-| **Topic Practice** | 4 | General, Math |
+| **Topic Practice** | 5 | Basics, General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 62 solutions
+- **JAVA**: 63 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-20 | [Q291 - Niven Numbers](./Problems/Topic-Practice/Basics/Q291-niven-numbers) | Topic Practice | Basics | `Beginner` | java | [View](./Problems/Topic-Practice/Basics/Q291-niven-numbers) |
 | 2026-12-19 | [Q0.291 - Niven / Harshad Number Divisibility](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) |
 | 2026-12-19 | [Q0.192 - Check Adam Number](./Problems/Level-1/Math/Q0.192-check-adam-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.192-check-adam-number) |
 | 2026-12-19 | [Q0.61 - LCM of Two Numbers](./Problems/Level-1/Math/Q0.61-lcm-of-two-numbers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.61-lcm-of-two-numbers) |
@@ -46,7 +47,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.54 - Sum of Numbers from 1 to N](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) |
 | 2026-12-17 | [Q0.53 - Print Numbers in Given Range](./Problems/Level-1/Math/Q0.53-print-numbers-in-given-range) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.53-print-numbers-in-given-range) |
 | 2026-12-17 | [Q0.52 - Print Numbers from 1 to N](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) |
-| 2026-12-17 | [Q0.51 - Check Odd or Even Without Arithmetic Operators](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) |
 
 ## Problem Index by Level & Category
 
@@ -126,7 +126,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Topic Practice (4 Problems)</b></summary>
+<summary><b>Topic Practice (5 Problems)</b></summary>
+
+#### Basics (1)
+
+- [Q291 - Niven Numbers](./Problems/Topic-Practice/Basics/Q291-niven-numbers) — `Beginner` (java)
 
 #### General (3)
 
