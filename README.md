@@ -4,25 +4,26 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-67%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-62-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-68%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-63-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 61 | Arrays, Math, Strings |
+| **Level 1** | 62 | Arrays, Math, Strings |
 | **Level 2** | 1 | Math |
 | **Topic Practice** | 5 | Basics, General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 64 solutions
+- **JAVA**: 65 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-20 | [Q0.290 - Armstrong Number Check](./Problems/Level-1/Math/Q0.290-armstrong-number-check) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.290-armstrong-number-check) |
 | 2026-12-20 | [Q507 - Perfect Number Problem](./Problems/Level-2/Math/Q507-perfect-number-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q507-perfect-number-problem) |
 | 2026-12-20 | [Q291 - Niven Numbers](./Problems/Topic-Practice/Basics/Q291-niven-numbers) | Topic Practice | Basics | `Beginner` | java | [View](./Problems/Topic-Practice/Basics/Q291-niven-numbers) |
 | 2026-12-19 | [Q0.291 - Niven / Harshad Number Divisibility](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) |
@@ -47,18 +48,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.64 - Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) |
 | 2026-12-17 | [Q0.58 - Print Even Numbers in Given Range](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) |
 | 2026-12-17 | [Q0.54 - Sum of Numbers from 1 to N](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.54-sum-of-numbers-from-1-to-n) |
-| 2026-12-17 | [Q0.53 - Print Numbers in Given Range](./Problems/Level-1/Math/Q0.53-print-numbers-in-given-range) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.53-print-numbers-in-given-range) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (61 Problems)</b></summary>
+<summary><b>Level 1 (62 Problems)</b></summary>
 
 #### Arrays (1)
 
 - [Q0.230 - Count Odd and Even Elements in Array](./Problems/Level-1/Arrays/Q0.230-count-odd-and-even-elements-in-array) — `Beginner` (java)
 
-#### Math (59)
+#### Math (60)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (java)
@@ -118,6 +118,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.180 - Reverse an Integer](./Problems/Level-1/Math/Q0.180-reverse-an-integer) — `Beginner` (java)
 - [Q0.181 - Check Palindrome Number](./Problems/Level-1/Math/Q0.181-check-palindrome-number) — `Beginner` (java)
 - [Q0.192 - Check Adam Number](./Problems/Level-1/Math/Q0.192-check-adam-number) — `Beginner` (java)
+- [Q0.290 - Armstrong Number Check](./Problems/Level-1/Math/Q0.290-armstrong-number-check) — `Beginner` (java)
 - [Q0.291 - Niven / Harshad Number Divisibility](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) — `Beginner` (java)
 
 #### Strings (1)

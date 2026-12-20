@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-20T03:27:24.950Z",
+  "lastSynced": "2026-12-20T03:44:37.651Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1250,6 +1250,24 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-20T03:27:24.950Z"
+    },
+    "Q0.290": {
+      "questionId": "Q0.290",
+      "title": "Armstrong Number Check",
+      "slug": "mid-assessment-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        "cprogram"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.290-armstrong-number-check",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-20T03:44:37.651Z"
     }
   },
   "projects": {}
