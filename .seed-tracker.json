@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-21T09:27:43.882Z",
+  "lastSynced": "2026-12-21T14:34:16.691Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1441,6 +1441,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-21T09:27:43.882Z"
+    },
+    "Q0.67": {
+      "questionId": "Q0.67",
+      "title": "Prime Factorization with Multiplicity",
+      "slug": "basic-level-1-looping-6",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.67-prime-factorization-with-multiplicity",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-21T14:34:16.691Z"
     }
   },
   "projects": {}
