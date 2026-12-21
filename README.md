@@ -4,25 +4,26 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-75%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-69-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-3-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-76%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-69-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-4-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
 | **Level 1** | 68 | Arrays, Math, Strings |
-| **Level 2** | 1 | Math |
+| **Level 2** | 2 | Math |
 | **Topic Practice** | 6 | Basics, General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 72 solutions
+- **JAVA**: 73 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-21 | [Q202 - Happy Number Problem](./Problems/Level-2/Math/Q202-happy-number-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q202-happy-number-problem) |
 | 2026-12-21 | [Q0.209 - Check Happy Number](./Problems/Level-1/Math/Q0.209-check-happy-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.209-check-happy-number) |
 | 2026-12-21 | [Q0.74 - Right Angled Triangle Star Pattern](./Problems/Level-1/Math/Q0.74-right-angled-triangle-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.74-right-angled-triangle-star-pattern) |
 | 2026-12-21 | [Q0.59 - Check Power of Two](./Problems/Level-1/Math/Q0.59-check-power-of-two) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.59-check-power-of-two) |
@@ -47,7 +48,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) |
 | 2026-12-18 | [Q0.56 - Sum of Factorials from 1 to N](./Problems/Level-1/Math/Q0.56-sum-of-factorials-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.56-sum-of-factorials-from-1-to-n) |
 | 2026-12-18 | [Q0.55 - Factorial of a Number](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) |
-| 2026-12-18 | [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) |
 
 ## Problem Index by Level & Category
 
@@ -134,10 +134,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Level 2 (1 Problem)</b></summary>
+<summary><b>Level 2 (2 Problems)</b></summary>
 
-#### Math (1)
+#### Math (2)
 
+- [Q202 - Happy Number Problem](./Problems/Level-2/Math/Q202-happy-number-problem) — `Easy` (java)
 - [Q507 - Perfect Number Problem](./Problems/Level-2/Math/Q507-perfect-number-problem) — `Easy` (java)
 
 </details>

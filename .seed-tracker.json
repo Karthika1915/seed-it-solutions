@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-21T08:46:58.556Z",
+  "lastSynced": "2026-12-21T09:19:04.874Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1402,6 +1402,26 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-21T08:46:58.556Z"
+    },
+    "Q202": {
+      "questionId": "Q202",
+      "title": "Happy Number Problem",
+      "slug": "happy-number",
+      "category": "Math",
+      "difficulty": "Easy",
+      "level": 2,
+      "qbCategory": "LCD",
+      "tags": [
+        "hash-table",
+        "math",
+        "two-pointers"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-2/Math/Q202-happy-number-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-21T09:19:04.874Z"
     }
   },
   "projects": {}
