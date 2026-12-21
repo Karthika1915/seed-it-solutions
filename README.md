@@ -4,25 +4,26 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-72%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-66-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-3-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-73%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-67-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-3-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 65 | Arrays, Math, Strings |
+| **Level 1** | 66 | Arrays, Math, Strings |
 | **Level 2** | 1 | Math |
 | **Topic Practice** | 6 | Basics, General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 69 solutions
+- **JAVA**: 70 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-21 | [Q0.59 - Check Power of Two](./Problems/Level-1/Math/Q0.59-check-power-of-two) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.59-check-power-of-two) |
 | 2026-12-20 | [Q0.66 - Count Factors of a Number](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) |
 | 2026-12-20 | [Q0.63 - Integer Multiplication Without Multiplication Operator](./Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator) |
 | 2026-12-20 | [Q0.62 - Integer Division Without Division Operator](./Problems/Level-1/Math/Q0.62-integer-division-without-division-operator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.62-integer-division-without-division-operator) |
@@ -47,18 +48,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) |
 | 2026-12-18 | [Q0.46 - Classify Character Type](./Problems/Level-1/Math/Q0.46-classify-character-type) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.46-classify-character-type) |
 | 2026-12-18 | [Q0.45 - Check Vowel or Consonant](./Problems/Level-1/Math/Q0.45-check-vowel-or-consonant) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.45-check-vowel-or-consonant) |
-| 2026-12-18 | [Q0.47 - Check Uppercase or Lowercase Letter](./Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.47-check-uppercase-or-lowercase-letter) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (65 Problems)</b></summary>
+<summary><b>Level 1 (66 Problems)</b></summary>
 
 #### Arrays (1)
 
 - [Q0.230 - Count Odd and Even Elements in Array](./Problems/Level-1/Arrays/Q0.230-count-odd-and-even-elements-in-array) — `Beginner` (java)
 
-#### Math (63)
+#### Math (64)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (java)
@@ -109,6 +109,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.56 - Sum of Factorials from 1 to N](./Problems/Level-1/Math/Q0.56-sum-of-factorials-from-1-to-n) — `Beginner` (java)
 - [Q0.57 - Print Odd Numbers from 1 to N](./Problems/Level-1/Math/Q0.57-print-odd-numbers-from-1-to-n) — `Beginner` (java)
 - [Q0.58 - Print Even Numbers in Given Range](./Problems/Level-1/Math/Q0.58-print-even-numbers-in-given-range) — `Beginner` (java)
+- [Q0.59 - Check Power of Two](./Problems/Level-1/Math/Q0.59-check-power-of-two) — `Beginner` (java)
 - [Q0.60 - Multiplication Table](./Problems/Level-1/Math/Q0.60-multiplication-table) — `Beginner` (java)
 - [Q0.61 - LCM of Two Numbers](./Problems/Level-1/Math/Q0.61-lcm-of-two-numbers) — `Beginner` (java)
 - [Q0.62 - Integer Division Without Division Operator](./Problems/Level-1/Math/Q0.62-integer-division-without-division-operator) — `Beginner` (java)

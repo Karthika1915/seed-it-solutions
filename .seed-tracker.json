@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-20T14:16:42.536Z",
+  "lastSynced": "2026-12-21T04:27:23.765Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1346,6 +1346,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-20T14:16:42.536Z"
+    },
+    "Q0.59": {
+      "questionId": "Q0.59",
+      "title": "Check Power of Two",
+      "slug": "basic-level-0-looping-8",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.59-check-power-of-two",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-21T04:27:23.765Z"
     }
   },
   "projects": {}
