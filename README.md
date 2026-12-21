@@ -4,25 +4,26 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-74%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-68-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-3-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-75%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-69-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-3-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 67 | Arrays, Math, Strings |
+| **Level 1** | 68 | Arrays, Math, Strings |
 | **Level 2** | 1 | Math |
 | **Topic Practice** | 6 | Basics, General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 71 solutions
+- **JAVA**: 72 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-21 | [Q0.209 - Check Happy Number](./Problems/Level-1/Math/Q0.209-check-happy-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.209-check-happy-number) |
 | 2026-12-21 | [Q0.74 - Right Angled Triangle Star Pattern](./Problems/Level-1/Math/Q0.74-right-angled-triangle-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.74-right-angled-triangle-star-pattern) |
 | 2026-12-21 | [Q0.59 - Check Power of Two](./Problems/Level-1/Math/Q0.59-check-power-of-two) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.59-check-power-of-two) |
 | 2026-12-20 | [Q0.66 - Count Factors of a Number](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) |
@@ -47,18 +48,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.56 - Sum of Factorials from 1 to N](./Problems/Level-1/Math/Q0.56-sum-of-factorials-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.56-sum-of-factorials-from-1-to-n) |
 | 2026-12-18 | [Q0.55 - Factorial of a Number](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.55-factorial-of-a-number) |
 | 2026-12-18 | [Q0.48 - Simple Arithmetic Expression Evaluator](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.48-simple-arithmetic-expression-evaluator) |
-| 2026-12-18 | [Q0.46 - Classify Character Type](./Problems/Level-1/Math/Q0.46-classify-character-type) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.46-classify-character-type) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (67 Problems)</b></summary>
+<summary><b>Level 1 (68 Problems)</b></summary>
 
 #### Arrays (1)
 
 - [Q0.230 - Count Odd and Even Elements in Array](./Problems/Level-1/Arrays/Q0.230-count-odd-and-even-elements-in-array) — `Beginner` (java)
 
-#### Math (65)
+#### Math (66)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (java)
@@ -123,6 +123,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.180 - Reverse an Integer](./Problems/Level-1/Math/Q0.180-reverse-an-integer) — `Beginner` (java)
 - [Q0.181 - Check Palindrome Number](./Problems/Level-1/Math/Q0.181-check-palindrome-number) — `Beginner` (java)
 - [Q0.192 - Check Adam Number](./Problems/Level-1/Math/Q0.192-check-adam-number) — `Beginner` (java)
+- [Q0.209 - Check Happy Number](./Problems/Level-1/Math/Q0.209-check-happy-number) — `Beginner` (java)
 - [Q0.290 - Armstrong Number Check](./Problems/Level-1/Math/Q0.290-armstrong-number-check) — `Beginner` (java)
 - [Q0.291 - Niven / Harshad Number Divisibility](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) — `Beginner` (java)
 
