@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-21T04:27:23.765Z",
+  "lastSynced": "2026-12-21T04:32:17.503Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1365,6 +1365,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-21T04:27:23.765Z"
+    },
+    "Q0.74": {
+      "questionId": "Q0.74",
+      "title": "Right Angled Triangle Star Pattern",
+      "slug": "basic-level-0-patterns-3",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.74-right-angled-triangle-star-pattern",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-21T04:32:17.503Z"
     }
   },
   "projects": {}
