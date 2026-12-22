@@ -4,7 +4,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-78%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-4-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-79%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-5-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
@@ -12,17 +12,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | :--- | :---: | :--- |
 | **Level 1** | 70 | Arrays, Math, Strings |
 | **Level 2** | 2 | Math |
-| **Topic Practice** | 6 | Basics, General, Math |
+| **Topic Practice** | 7 | Basics, General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 75 solutions
+- **JAVA**: 76 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-22 | [Q2413 - Smallest Even Multiple Problem](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) |
 | 2026-12-21 | [Q0.67 - Prime Factorization with Multiplicity](./Problems/Level-1/Math/Q0.67-prime-factorization-with-multiplicity) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.67-prime-factorization-with-multiplicity) |
 | 2026-12-21 | [Q0.75 - Inverted Right Triangle Star Pattern](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) |
 | 2026-12-21 | [Q202 - Happy Number Problem](./Problems/Level-2/Math/Q202-happy-number-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q202-happy-number-problem) |
@@ -47,7 +48,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) |
 | 2026-12-18 | [Q0.31 - Decimal to Octal and Hexadecimal](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) |
 | 2026-12-18 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation) |
-| 2026-12-18 | [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.21-format-two-numbers-with-width-padding) |
 
 ## Problem Index by Level & Category
 
@@ -146,7 +146,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Topic Practice (6 Problems)</b></summary>
+<summary><b>Topic Practice (7 Problems)</b></summary>
 
 #### Basics (1)
 
@@ -158,8 +158,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.144 - Basic_Level_0_Arrays_2](./Problems/general/q0-144-basic-level-0-arrays-2) — `Medium` (python3)
 - [Q0.145 - Basic_Level_0_Arrays_3](./Problems/general/q0-145-basic-level-0-arrays-3) — `Medium` (python3)
 
-#### Math (2)
+#### Math (3)
 
+- [Q2413 - Smallest Even Multiple Problem](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) — `Easy` (java)
 - [Q4052 - Armstrong Number](./Problems/Topic-Practice/Math/Q4052-armstrong-number) — `Easy` (java)
 - [Q4113 - Print factorial](./Problems/Topic-Practice/Math/Q4113-print-factorial) — `Easy` (java)
 

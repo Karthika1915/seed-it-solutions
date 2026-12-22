@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-21T14:34:16.691Z",
+  "lastSynced": "2026-12-22T02:54:32.604Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1460,6 +1460,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-21T14:34:16.691Z"
+    },
+    "Q2413": {
+      "questionId": "Q2413",
+      "title": "Smallest Even Multiple Problem",
+      "slug": "smallest-even-multiple",
+      "category": "Math",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "LCD",
+      "tags": [
+        "math",
+        "number-theory"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-22T02:54:32.604Z"
     }
   },
   "projects": {}
