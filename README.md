@@ -4,7 +4,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-80%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-6-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-81%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-7-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
@@ -12,17 +12,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | :--- | :---: | :--- |
 | **Level 1** | 70 | Arrays, Math, Strings |
 | **Level 2** | 3 | Math |
-| **Topic Practice** | 7 | Basics, General, Math |
+| **Topic Practice** | 8 | Basics, General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 77 solutions
+- **JAVA**: 78 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-22 | [Q2469 - Convert the Temperature Problem](./Problems/Topic-Practice/Math/Q2469-convert-the-temperature-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2469-convert-the-temperature-problem) |
 | 2026-12-22 | [Q2235 - Add Two Integers Problem](./Problems/Level-2/Math/Q2235-add-two-integers-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q2235-add-two-integers-problem) |
 | 2026-12-22 | [Q2413 - Smallest Even Multiple Problem](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) |
 | 2026-12-21 | [Q0.67 - Prime Factorization with Multiplicity](./Problems/Level-1/Math/Q0.67-prime-factorization-with-multiplicity) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.67-prime-factorization-with-multiplicity) |
@@ -47,7 +48,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.163 - Sum of Digits of a Number](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) |
 | 2026-12-18 | [Q0.60 - Multiplication Table](./Problems/Level-1/Math/Q0.60-multiplication-table) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.60-multiplication-table) |
 | 2026-12-18 | [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) |
-| 2026-12-18 | [Q0.31 - Decimal to Octal and Hexadecimal](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) |
 
 ## Problem Index by Level & Category
 
@@ -147,7 +147,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Topic Practice (7 Problems)</b></summary>
+<summary><b>Topic Practice (8 Problems)</b></summary>
 
 #### Basics (1)
 
@@ -159,9 +159,10 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.144 - Basic_Level_0_Arrays_2](./Problems/general/q0-144-basic-level-0-arrays-2) — `Medium` (python3)
 - [Q0.145 - Basic_Level_0_Arrays_3](./Problems/general/q0-145-basic-level-0-arrays-3) — `Medium` (python3)
 
-#### Math (3)
+#### Math (4)
 
 - [Q2413 - Smallest Even Multiple Problem](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) — `Easy` (java)
+- [Q2469 - Convert the Temperature Problem](./Problems/Topic-Practice/Math/Q2469-convert-the-temperature-problem) — `Easy` (java)
 - [Q4052 - Armstrong Number](./Problems/Topic-Practice/Math/Q4052-armstrong-number) — `Easy` (java)
 - [Q4113 - Print factorial](./Problems/Topic-Practice/Math/Q4113-print-factorial) — `Easy` (java)
 
