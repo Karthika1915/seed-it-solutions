@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-22T03:10:29.884Z",
+  "lastSynced": "2026-12-22T03:14:45.874Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1534,6 +1534,24 @@
         "c"
       ],
       "lastSolvedAt": "2026-12-22T03:10:29.884Z"
+    },
+    "Q1281": {
+      "questionId": "Q1281",
+      "title": "Subtract the Product and Sum of Digits of an Integer Problem",
+      "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+      "category": "Math",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "LCD",
+      "tags": [
+        "math"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Math/Q1281-subtract-the-product-and-sum-of-digits-of-an-integer-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-22T03:14:45.874Z"
     }
   },
   "projects": {}
