@@ -4,25 +4,26 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-79%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-5-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-80%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-6-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
 | **Level 1** | 70 | Arrays, Math, Strings |
-| **Level 2** | 2 | Math |
+| **Level 2** | 3 | Math |
 | **Topic Practice** | 7 | Basics, General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 76 solutions
+- **JAVA**: 77 solutions
 - **PYTHON3**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-22 | [Q2235 - Add Two Integers Problem](./Problems/Level-2/Math/Q2235-add-two-integers-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q2235-add-two-integers-problem) |
 | 2026-12-22 | [Q2413 - Smallest Even Multiple Problem](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) |
 | 2026-12-21 | [Q0.67 - Prime Factorization with Multiplicity](./Problems/Level-1/Math/Q0.67-prime-factorization-with-multiplicity) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.67-prime-factorization-with-multiplicity) |
 | 2026-12-21 | [Q0.75 - Inverted Right Triangle Star Pattern](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) |
@@ -47,7 +48,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.60 - Multiplication Table](./Problems/Level-1/Math/Q0.60-multiplication-table) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.60-multiplication-table) |
 | 2026-12-18 | [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) |
 | 2026-12-18 | [Q0.31 - Decimal to Octal and Hexadecimal](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.31-decimal-to-octal-and-hexadecimal) |
-| 2026-12-18 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation) |
 
 ## Problem Index by Level & Category
 
@@ -136,12 +136,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Level 2 (2 Problems)</b></summary>
+<summary><b>Level 2 (3 Problems)</b></summary>
 
-#### Math (2)
+#### Math (3)
 
 - [Q202 - Happy Number Problem](./Problems/Level-2/Math/Q202-happy-number-problem) — `Easy` (java)
 - [Q507 - Perfect Number Problem](./Problems/Level-2/Math/Q507-perfect-number-problem) — `Easy` (java)
+- [Q2235 - Add Two Integers Problem](./Problems/Level-2/Math/Q2235-add-two-integers-problem) — `Easy` (java)
 
 </details>
 
