@@ -4,25 +4,27 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-81%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-7-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-82%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-8-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
 | **Level 1** | 70 | Arrays, Math, Strings |
-| **Level 2** | 3 | Math |
+| **Level 2** | 4 | Bit Manipulation, Math |
 | **Topic Practice** | 8 | Basics, General, Math |
 
 ### Languages Breakdown
 
 - **JAVA**: 78 solutions
 - **PYTHON3**: 3 solutions
+- **C**: 1 solution
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-22 | [Q1342 - Count of Steps to Reduce a Number to Zero](./Problems/Level-2/Bit-Manipulation/Q1342-count-of-steps-to-reduce-a-number-to-zero) | Level 2 | Bit Manipulation | `Easy` | c | [View](./Problems/Level-2/Bit-Manipulation/Q1342-count-of-steps-to-reduce-a-number-to-zero) |
 | 2026-12-22 | [Q2469 - Convert the Temperature Problem](./Problems/Topic-Practice/Math/Q2469-convert-the-temperature-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2469-convert-the-temperature-problem) |
 | 2026-12-22 | [Q2235 - Add Two Integers Problem](./Problems/Level-2/Math/Q2235-add-two-integers-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q2235-add-two-integers-problem) |
 | 2026-12-22 | [Q2413 - Smallest Even Multiple Problem](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) |
@@ -47,7 +49,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.180 - Reverse an Integer](./Problems/Level-1/Math/Q0.180-reverse-an-integer) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.180-reverse-an-integer) |
 | 2026-12-18 | [Q0.163 - Sum of Digits of a Number](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) |
 | 2026-12-18 | [Q0.60 - Multiplication Table](./Problems/Level-1/Math/Q0.60-multiplication-table) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.60-multiplication-table) |
-| 2026-12-18 | [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) |
 
 ## Problem Index by Level & Category
 
@@ -136,7 +137,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Level 2 (3 Problems)</b></summary>
+<summary><b>Level 2 (4 Problems)</b></summary>
+
+#### Bit Manipulation (1)
+
+- [Q1342 - Count of Steps to Reduce a Number to Zero](./Problems/Level-2/Bit-Manipulation/Q1342-count-of-steps-to-reduce-a-number-to-zero) — `Easy` (c)
 
 #### Math (3)
 
