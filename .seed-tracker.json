@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-23T04:54:59.956Z",
+  "lastSynced": "2026-12-23T05:04:13.098Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1570,6 +1570,24 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-23T04:54:59.956Z"
+    },
+    "Q2520": {
+      "questionId": "Q2520",
+      "title": "Calculate the Count of the Digits That Divide a Number",
+      "slug": "count-the-digits-that-divide-a-number",
+      "category": "Math",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "LCD",
+      "tags": [
+        "math"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Math/Q2520-calculate-the-count-of-the-digits-that-divide-a-number",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-23T05:04:13.098Z"
     }
   },
   "projects": {}
