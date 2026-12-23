@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-23T05:30:15.364Z",
+  "lastSynced": "2026-12-23T05:53:02.224Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1667,6 +1667,26 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-23T05:30:15.364Z"
+    },
+    "Q258": {
+      "questionId": "Q258",
+      "title": "Add Digits Problem",
+      "slug": "add-digits",
+      "category": "Math",
+      "difficulty": "Easy",
+      "level": 2,
+      "qbCategory": "LCD",
+      "tags": [
+        "math",
+        "simulation",
+        "number-theory"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-2/Math/Q258-add-digits-problem",
+      "languages": [
+        "c"
+      ],
+      "lastSolvedAt": "2026-12-23T05:53:02.224Z"
     }
   },
   "projects": {}

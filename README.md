@@ -4,26 +4,27 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-89%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-15-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-90%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-16-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
 | **Level 1** | 70 | Arrays, Math, Strings |
-| **Level 2** | 7 | Bit Manipulation, Math, Recursion, Strings |
+| **Level 2** | 8 | Bit Manipulation, Math, Recursion, Strings |
 | **Topic Practice** | 12 | Basics, General, Math, Recursion |
 
 ### Languages Breakdown
 
 - **JAVA**: 85 solutions
 - **PYTHON3**: 3 solutions
-- **C**: 1 solution
+- **C**: 2 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-23 | [Q258 - Add Digits Problem](./Problems/Level-2/Math/Q258-add-digits-problem) | Level 2 | Math | `Easy` | c | [View](./Problems/Level-2/Math/Q258-add-digits-problem) |
 | 2026-12-23 | [Q231 - Power of Two Problem](./Problems/Level-2/Recursion/Q231-power-of-two-problem) | Level 2 | Recursion | `Easy` | java | [View](./Problems/Level-2/Recursion/Q231-power-of-two-problem) |
 | 2026-12-23 | [Q342 - Power of Four Problem](./Problems/Level-2/Recursion/Q342-power-of-four-problem) | Level 2 | Recursion | `Easy` | java | [View](./Problems/Level-2/Recursion/Q342-power-of-four-problem) |
 | 2026-12-23 | [Q326 - Power of Three Problem](./Problems/Topic-Practice/Recursion/Q326-power-of-three-problem) | Topic Practice | Recursion | `Easy` | java | [View](./Problems/Topic-Practice/Recursion/Q326-power-of-three-problem) |
@@ -48,7 +49,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-20 | [Q0.290 - Armstrong Number Check](./Problems/Level-1/Math/Q0.290-armstrong-number-check) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.290-armstrong-number-check) |
 | 2026-12-20 | [Q507 - Perfect Number Problem](./Problems/Level-2/Math/Q507-perfect-number-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q507-perfect-number-problem) |
 | 2026-12-20 | [Q291 - Niven Numbers](./Problems/Topic-Practice/Basics/Q291-niven-numbers) | Topic Practice | Basics | `Beginner` | java | [View](./Problems/Topic-Practice/Basics/Q291-niven-numbers) |
-| 2026-12-19 | [Q0.291 - Niven / Harshad Number Divisibility](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) |
 
 ## Problem Index by Level & Category
 
@@ -137,15 +137,16 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Level 2 (7 Problems)</b></summary>
+<summary><b>Level 2 (8 Problems)</b></summary>
 
 #### Bit Manipulation (1)
 
 - [Q1342 - Count of Steps to Reduce a Number to Zero](./Problems/Level-2/Bit-Manipulation/Q1342-count-of-steps-to-reduce-a-number-to-zero) — `Easy` (c)
 
-#### Math (3)
+#### Math (4)
 
 - [Q202 - Happy Number Problem](./Problems/Level-2/Math/Q202-happy-number-problem) — `Easy` (java)
+- [Q258 - Add Digits Problem](./Problems/Level-2/Math/Q258-add-digits-problem) — `Easy` (c)
 - [Q507 - Perfect Number Problem](./Problems/Level-2/Math/Q507-perfect-number-problem) — `Easy` (java)
 - [Q2235 - Add Two Integers Problem](./Problems/Level-2/Math/Q2235-add-two-integers-problem) — `Easy` (java)
 
