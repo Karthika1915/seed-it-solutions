@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-23T05:20:41.376Z",
+  "lastSynced": "2026-12-23T05:25:38.286Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1627,6 +1627,26 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-23T05:20:41.376Z"
+    },
+    "Q342": {
+      "questionId": "Q342",
+      "title": "Power of Four Problem",
+      "slug": "power-of-four",
+      "category": "Recursion",
+      "difficulty": "Easy",
+      "level": 2,
+      "qbCategory": "LCD",
+      "tags": [
+        "math",
+        "bit-manipulation",
+        "recursion"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-2/Recursion/Q342-power-of-four-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-23T05:25:38.286Z"
     }
   },
   "projects": {}
