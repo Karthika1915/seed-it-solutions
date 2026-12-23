@@ -4,19 +4,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-85%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-11-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-86%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-12-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
 | **Level 1** | 70 | Arrays, Math, Strings |
-| **Level 2** | 4 | Bit Manipulation, Math |
+| **Level 2** | 5 | Bit Manipulation, Math, Strings |
 | **Topic Practice** | 11 | Basics, General, Math |
 
 ### Languages Breakdown
 
-- **JAVA**: 81 solutions
+- **JAVA**: 82 solutions
 - **PYTHON3**: 3 solutions
 - **C**: 1 solution
 
@@ -24,6 +24,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-23 | [Q412 - Fizz Buzz Problem](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) | Level 2 | Strings | `Easy` | java | [View](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) |
 | 2026-12-23 | [Q2520 - Calculate the Count of the Digits That Divide a Number](./Problems/Topic-Practice/Math/Q2520-calculate-the-count-of-the-digits-that-divide-a-number) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2520-calculate-the-count-of-the-digits-that-divide-a-number) |
 | 2026-12-23 | [Q2544 - Alternating Digit Sum Problem](./Problems/Topic-Practice/Math/Q2544-alternating-digit-sum-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2544-alternating-digit-sum-problem) |
 | 2026-12-22 | [Q1281 - Subtract the Product and Sum of Digits of an Integer Problem](./Problems/Topic-Practice/Math/Q1281-subtract-the-product-and-sum-of-digits-of-an-integer-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q1281-subtract-the-product-and-sum-of-digits-of-an-integer-problem) |
@@ -48,7 +49,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-19 | [Q0.192 - Check Adam Number](./Problems/Level-1/Math/Q0.192-check-adam-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.192-check-adam-number) |
 | 2026-12-19 | [Q0.61 - LCM of Two Numbers](./Problems/Level-1/Math/Q0.61-lcm-of-two-numbers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.61-lcm-of-two-numbers) |
 | 2026-12-18 | [Q0.164 - Product of Digits of a Number](./Problems/Level-1/Math/Q0.164-product-of-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.164-product-of-digits-of-a-number) |
-| 2026-12-18 | [Q0.230 - Count Odd and Even Elements in Array](./Problems/Level-1/Arrays/Q0.230-count-odd-and-even-elements-in-array) | Level 1 | Arrays | `Beginner` | java | [View](./Problems/Level-1/Arrays/Q0.230-count-odd-and-even-elements-in-array) |
 
 ## Problem Index by Level & Category
 
@@ -137,7 +137,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Level 2 (4 Problems)</b></summary>
+<summary><b>Level 2 (5 Problems)</b></summary>
 
 #### Bit Manipulation (1)
 
@@ -148,6 +148,10 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q202 - Happy Number Problem](./Problems/Level-2/Math/Q202-happy-number-problem) — `Easy` (java)
 - [Q507 - Perfect Number Problem](./Problems/Level-2/Math/Q507-perfect-number-problem) — `Easy` (java)
 - [Q2235 - Add Two Integers Problem](./Problems/Level-2/Math/Q2235-add-two-integers-problem) — `Easy` (java)
+
+#### Strings (1)
+
+- [Q412 - Fizz Buzz Problem](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) — `Easy` (java)
 
 </details>
 

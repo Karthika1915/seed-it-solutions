@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-23T05:04:13.098Z",
+  "lastSynced": "2026-12-23T05:14:38.972Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1588,6 +1588,26 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-23T05:04:13.098Z"
+    },
+    "Q412": {
+      "questionId": "Q412",
+      "title": "Fizz Buzz Problem",
+      "slug": "fizz-buzz",
+      "category": "Strings",
+      "difficulty": "Easy",
+      "level": 2,
+      "qbCategory": "LCD",
+      "tags": [
+        "math",
+        "string",
+        "simulation"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-2/Strings/Q412-fizz-buzz-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-23T05:14:38.972Z"
     }
   },
   "projects": {}
