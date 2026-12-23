@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-23T05:14:38.972Z",
+  "lastSynced": "2026-12-23T05:20:41.376Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1608,6 +1608,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-23T05:14:38.972Z"
+    },
+    "Q326": {
+      "questionId": "Q326",
+      "title": "Power of Three Problem",
+      "slug": "power-of-three",
+      "category": "Recursion",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "LCD",
+      "tags": [
+        "math",
+        "recursion"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Recursion/Q326-power-of-three-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-23T05:20:41.376Z"
     }
   },
   "projects": {}
