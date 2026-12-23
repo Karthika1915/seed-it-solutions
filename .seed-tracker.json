@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-23T05:25:38.286Z",
+  "lastSynced": "2026-12-23T05:30:15.364Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1647,6 +1647,26 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-23T05:25:38.286Z"
+    },
+    "Q231": {
+      "questionId": "Q231",
+      "title": "Power of Two Problem",
+      "slug": "power-of-two",
+      "category": "Recursion",
+      "difficulty": "Easy",
+      "level": 2,
+      "qbCategory": "LCD",
+      "tags": [
+        "math",
+        "bit-manipulation",
+        "recursion"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-2/Recursion/Q231-power-of-two-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-23T05:30:15.364Z"
     }
   },
   "projects": {}
