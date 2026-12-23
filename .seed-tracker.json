@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-23T05:53:02.224Z",
+  "lastSynced": "2026-12-23T06:11:25.889Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1687,6 +1687,26 @@
         "c"
       ],
       "lastSolvedAt": "2026-12-23T05:53:02.224Z"
+    },
+    "Q4387": {
+      "questionId": "Q4387",
+      "title": "Sum of Array elements",
+      "slug": "sum-of-array-elements",
+      "category": "Arrays",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "CCD",
+      "tags": [
+        "Array",
+        "Summation",
+        "Searching"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Arrays/Q4387-sum-of-array-elements",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-23T06:11:25.889Z"
     }
   },
   "projects": {}
