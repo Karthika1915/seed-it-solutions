@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-23T06:13:40.947Z",
+  "lastSynced": "2026-12-24T15:02:04.099Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1707,6 +1707,24 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-23T06:13:40.947Z"
+    },
+    "Q263": {
+      "questionId": "Q263",
+      "title": "Ugly Number Problem",
+      "slug": "ugly-number",
+      "category": "Math",
+      "difficulty": "Easy",
+      "level": 2,
+      "qbCategory": "LCD",
+      "tags": [
+        "math"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-2/Math/Q263-ugly-number-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-24T15:02:04.099Z"
     }
   },
   "projects": {}
