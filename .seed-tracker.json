@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-24T15:02:04.099Z",
+  "lastSynced": "2026-12-24T15:09:06.015Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1725,6 +1725,24 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-24T15:02:04.099Z"
+    },
+    "Q3099": {
+      "questionId": "Q3099",
+      "title": "Harshad Number Problem",
+      "slug": "harshad-number",
+      "category": "Math",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "LCD",
+      "tags": [
+        "math"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Math/Q3099-harshad-number-problem",
+      "languages": [
+        "c"
+      ],
+      "lastSolvedAt": "2026-12-24T15:09:06.015Z"
     }
   },
   "projects": {}

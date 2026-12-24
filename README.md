@@ -4,7 +4,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-92%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-18-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-93%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-19-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
@@ -12,18 +12,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | :--- | :---: | :--- |
 | **Level 1** | 70 | Arrays, Math, Strings |
 | **Level 2** | 9 | Bit Manipulation, Math, Recursion, Strings |
-| **Topic Practice** | 13 | Arrays, Basics, General, Math, Recursion |
+| **Topic Practice** | 14 | Arrays, Basics, General, Math, Recursion |
 
 ### Languages Breakdown
 
 - **JAVA**: 87 solutions
+- **C**: 3 solutions
 - **PYTHON3**: 3 solutions
-- **C**: 2 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-24 | [Q3099 - Harshad Number Problem](./Problems/Topic-Practice/Math/Q3099-harshad-number-problem) | Topic Practice | Math | `Easy` | c | [View](./Problems/Topic-Practice/Math/Q3099-harshad-number-problem) |
 | 2026-12-24 | [Q263 - Ugly Number Problem](./Problems/Level-2/Math/Q263-ugly-number-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q263-ugly-number-problem) |
 | 2026-12-23 | [Q4387 - Sum of Array elements](./Problems/Topic-Practice/Arrays/Q4387-sum-of-array-elements) | Topic Practice | Arrays | `Easy` | java | [View](./Problems/Topic-Practice/Arrays/Q4387-sum-of-array-elements) |
 | 2026-12-23 | [Q258 - Add Digits Problem](./Problems/Level-2/Math/Q258-add-digits-problem) | Level 2 | Math | `Easy` | c | [View](./Problems/Level-2/Math/Q258-add-digits-problem) |
@@ -48,7 +49,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-20 | [Q0.63 - Integer Multiplication Without Multiplication Operator](./Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator) |
 | 2026-12-20 | [Q0.62 - Integer Division Without Division Operator](./Problems/Level-1/Math/Q0.62-integer-division-without-division-operator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.62-integer-division-without-division-operator) |
 | 2026-12-20 | [Q4052 - Armstrong Number](./Problems/Topic-Practice/Math/Q4052-armstrong-number) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q4052-armstrong-number) |
-| 2026-12-20 | [Q0.290 - Armstrong Number Check](./Problems/Level-1/Math/Q0.290-armstrong-number-check) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.290-armstrong-number-check) |
 
 ## Problem Index by Level & Category
 
@@ -163,7 +163,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Topic Practice (13 Problems)</b></summary>
+<summary><b>Topic Practice (14 Problems)</b></summary>
 
 #### Arrays (1)
 
@@ -179,13 +179,14 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.144 - Basic_Level_0_Arrays_2](./Problems/general/q0-144-basic-level-0-arrays-2) — `Medium` (python3)
 - [Q0.145 - Basic_Level_0_Arrays_3](./Problems/general/q0-145-basic-level-0-arrays-3) — `Medium` (python3)
 
-#### Math (7)
+#### Math (8)
 
 - [Q1281 - Subtract the Product and Sum of Digits of an Integer Problem](./Problems/Topic-Practice/Math/Q1281-subtract-the-product-and-sum-of-digits-of-an-integer-problem) — `Easy` (java)
 - [Q2413 - Smallest Even Multiple Problem](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) — `Easy` (java)
 - [Q2469 - Convert the Temperature Problem](./Problems/Topic-Practice/Math/Q2469-convert-the-temperature-problem) — `Easy` (java)
 - [Q2520 - Calculate the Count of the Digits That Divide a Number](./Problems/Topic-Practice/Math/Q2520-calculate-the-count-of-the-digits-that-divide-a-number) — `Easy` (java)
 - [Q2544 - Alternating Digit Sum Problem](./Problems/Topic-Practice/Math/Q2544-alternating-digit-sum-problem) — `Easy` (java)
+- [Q3099 - Harshad Number Problem](./Problems/Topic-Practice/Math/Q3099-harshad-number-problem) — `Easy` (c)
 - [Q4052 - Armstrong Number](./Problems/Topic-Practice/Math/Q4052-armstrong-number) — `Easy` (java)
 - [Q4113 - Print factorial](./Problems/Topic-Practice/Math/Q4113-print-factorial) — `Easy` (java)
 
