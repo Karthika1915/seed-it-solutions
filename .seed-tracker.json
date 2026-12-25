@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-25T13:17:39.019Z",
+  "lastSynced": "2026-12-25T13:22:36.339Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1762,6 +1762,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-25T13:17:39.019Z"
+    },
+    "Q1672": {
+      "questionId": "Q1672",
+      "title": "Richest Customer Wealth Problem",
+      "slug": "richest-customer-wealth",
+      "category": "Arrays",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "LCD",
+      "tags": [
+        "array",
+        "matrix"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Arrays/Q1672-richest-customer-wealth-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-25T13:22:36.339Z"
     }
   },
   "projects": {}
