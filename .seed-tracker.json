@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-25T13:33:17.191Z",
+  "lastSynced": "2026-12-25T13:38:10.477Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1800,6 +1800,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-25T13:33:17.191Z"
+    },
+    "Q0.76": {
+      "questionId": "Q0.76",
+      "title": "Consecutive Number Triangle Pattern",
+      "slug": "basic-level-0-patterns-5",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.76-consecutive-number-triangle-pattern",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-25T13:38:10.477Z"
     }
   },
   "projects": {}
