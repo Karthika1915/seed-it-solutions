@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-24T15:09:06.015Z",
+  "lastSynced": "2026-12-25T13:17:39.019Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1743,6 +1743,25 @@
         "c"
       ],
       "lastSolvedAt": "2026-12-24T15:09:06.015Z"
+    },
+    "Q1480": {
+      "questionId": "Q1480",
+      "title": "Running Sum of 1d Array Problem",
+      "slug": "running-sum-of-1d-array",
+      "category": "Arrays",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "LCD",
+      "tags": [
+        "array",
+        "prefix-sum"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Arrays/Q1480-running-sum-of-1d-array-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-25T13:17:39.019Z"
     }
   },
   "projects": {}

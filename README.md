@@ -4,7 +4,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-93%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-19-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-94%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-71-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-20-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
@@ -12,11 +12,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | :--- | :---: | :--- |
 | **Level 1** | 70 | Arrays, Math, Strings |
 | **Level 2** | 9 | Bit Manipulation, Math, Recursion, Strings |
-| **Topic Practice** | 14 | Arrays, Basics, General, Math, Recursion |
+| **Topic Practice** | 15 | Arrays, Basics, General, Math, Recursion |
 
 ### Languages Breakdown
 
-- **JAVA**: 87 solutions
+- **JAVA**: 88 solutions
 - **C**: 3 solutions
 - **PYTHON3**: 3 solutions
 
@@ -24,6 +24,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-25 | [Q1480 - Running Sum of 1d Array Problem](./Problems/Topic-Practice/Arrays/Q1480-running-sum-of-1d-array-problem) | Topic Practice | Arrays | `Easy` | java | [View](./Problems/Topic-Practice/Arrays/Q1480-running-sum-of-1d-array-problem) |
 | 2026-12-24 | [Q3099 - Harshad Number Problem](./Problems/Topic-Practice/Math/Q3099-harshad-number-problem) | Topic Practice | Math | `Easy` | c | [View](./Problems/Topic-Practice/Math/Q3099-harshad-number-problem) |
 | 2026-12-24 | [Q263 - Ugly Number Problem](./Problems/Level-2/Math/Q263-ugly-number-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q263-ugly-number-problem) |
 | 2026-12-23 | [Q4387 - Sum of Array elements](./Problems/Topic-Practice/Arrays/Q4387-sum-of-array-elements) | Topic Practice | Arrays | `Easy` | java | [View](./Problems/Topic-Practice/Arrays/Q4387-sum-of-array-elements) |
@@ -48,7 +49,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-20 | [Q0.66 - Count Factors of a Number](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) |
 | 2026-12-20 | [Q0.63 - Integer Multiplication Without Multiplication Operator](./Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator) |
 | 2026-12-20 | [Q0.62 - Integer Division Without Division Operator](./Problems/Level-1/Math/Q0.62-integer-division-without-division-operator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.62-integer-division-without-division-operator) |
-| 2026-12-20 | [Q4052 - Armstrong Number](./Problems/Topic-Practice/Math/Q4052-armstrong-number) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q4052-armstrong-number) |
 
 ## Problem Index by Level & Category
 
@@ -163,10 +163,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Topic Practice (14 Problems)</b></summary>
+<summary><b>Topic Practice (15 Problems)</b></summary>
 
-#### Arrays (1)
+#### Arrays (2)
 
+- [Q1480 - Running Sum of 1d Array Problem](./Problems/Topic-Practice/Arrays/Q1480-running-sum-of-1d-array-problem) — `Easy` (java)
 - [Q4387 - Sum of Array elements](./Problems/Topic-Practice/Arrays/Q4387-sum-of-array-elements) — `Easy` (java)
 
 #### Basics (1)
