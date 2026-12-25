@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-25T13:44:06.927Z",
+  "lastSynced": "2026-12-25T13:50:49.020Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1838,6 +1838,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-25T13:44:06.927Z"
+    },
+    "Q0.79": {
+      "questionId": "Q0.79",
+      "title": "Inverted Number Triangle Pattern",
+      "slug": "basic-level-0-patterns-8",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.79-inverted-number-triangle-pattern",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-25T13:50:49.020Z"
     }
   },
   "projects": {}
