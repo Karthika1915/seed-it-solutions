@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-25T14:50:36.579Z",
+  "lastSynced": "2026-12-26T15:09:04.315Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1876,6 +1876,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-25T14:50:36.579Z"
+    },
+    "Q0.80": {
+      "questionId": "Q0.80",
+      "title": "Descending Number Triangle Pattern",
+      "slug": "basic-level-0-patterns-9",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.80-descending-number-triangle-pattern",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-26T15:09:04.315Z"
     }
   },
   "projects": {}
