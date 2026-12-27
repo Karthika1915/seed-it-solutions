@@ -4,7 +4,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-103%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-77-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-23-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-104%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-78-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-23-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
@@ -12,11 +12,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | :--- | :---: | :--- |
 | **Level 1** | 76 | Arrays, Math, Strings |
 | **Level 2** | 9 | Bit Manipulation, Math, Recursion, Strings |
-| **Topic Practice** | 18 | Arrays, Basics, General, Implementation, Math, Recursion, Strings |
+| **Topic Practice** | 19 | Arrays, Basics, General, Implementation, Math, Recursion, Strings |
 
 ### Languages Breakdown
 
-- **JAVA**: 97 solutions
+- **JAVA**: 98 solutions
 - **C**: 3 solutions
 - **PYTHON3**: 3 solutions
 
@@ -24,6 +24,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-27 | [Q163 - Sum of Digits](./Problems/Topic-Practice/Math/Q163-sum-of-digits) | Topic Practice | Math | `Beginner` | java | [View](./Problems/Topic-Practice/Math/Q163-sum-of-digits) |
 | 2026-12-27 | [Q4121 - Even odd](./Problems/Topic-Practice/Implementation/Q4121-even-odd) | Topic Practice | Implementation | `Easy` | java | [View](./Problems/Topic-Practice/Implementation/Q4121-even-odd) |
 | 2026-12-27 | [Q709 - To Lower Case Problem](./Problems/Topic-Practice/Strings/Q709-to-lower-case-problem) | Topic Practice | Strings | `Easy` | java | [View](./Problems/Topic-Practice/Strings/Q709-to-lower-case-problem) |
 | 2026-12-26 | [Q0.80 - Descending Number Triangle Pattern](./Problems/Level-1/Math/Q0.80-descending-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.80-descending-number-triangle-pattern) |
@@ -48,7 +49,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-22 | [Q1342 - Count of Steps to Reduce a Number to Zero](./Problems/Level-2/Bit-Manipulation/Q1342-count-of-steps-to-reduce-a-number-to-zero) | Level 2 | Bit Manipulation | `Easy` | c | [View](./Problems/Level-2/Bit-Manipulation/Q1342-count-of-steps-to-reduce-a-number-to-zero) |
 | 2026-12-22 | [Q2469 - Convert the Temperature Problem](./Problems/Topic-Practice/Math/Q2469-convert-the-temperature-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2469-convert-the-temperature-problem) |
 | 2026-12-22 | [Q2235 - Add Two Integers Problem](./Problems/Level-2/Math/Q2235-add-two-integers-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q2235-add-two-integers-problem) |
-| 2026-12-22 | [Q2413 - Smallest Even Multiple Problem](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) |
 
 ## Problem Index by Level & Category
 
@@ -169,7 +169,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Topic Practice (18 Problems)</b></summary>
+<summary><b>Topic Practice (19 Problems)</b></summary>
 
 #### Arrays (3)
 
@@ -191,8 +191,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 - [Q4121 - Even odd](./Problems/Topic-Practice/Implementation/Q4121-even-odd) — `Easy` (java)
 
-#### Math (8)
+#### Math (9)
 
+- [Q163 - Sum of Digits](./Problems/Topic-Practice/Math/Q163-sum-of-digits) — `Beginner` (java)
 - [Q1281 - Subtract the Product and Sum of Digits of an Integer Problem](./Problems/Topic-Practice/Math/Q1281-subtract-the-product-and-sum-of-digits-of-an-integer-problem) — `Easy` (java)
 - [Q2413 - Smallest Even Multiple Problem](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) — `Easy` (java)
 - [Q2469 - Convert the Temperature Problem](./Problems/Topic-Practice/Math/Q2469-convert-the-temperature-problem) — `Easy` (java)

@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-27T14:49:16.455Z",
+  "lastSynced": "2026-12-27T14:57:41.246Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1936,6 +1936,24 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-27T14:49:16.455Z"
+    },
+    "Q163": {
+      "questionId": "Q163",
+      "title": "Sum of Digits",
+      "slug": "sum-of-digits",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": null,
+      "qbCategory": "LCD",
+      "tags": [
+        "Number Based Problems"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Math/Q163-sum-of-digits",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-27T14:57:41.246Z"
     }
   },
   "projects": {}
