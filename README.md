@@ -4,7 +4,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-101%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-77-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-21-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-102%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-77-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-22-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
@@ -12,11 +12,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | :--- | :---: | :--- |
 | **Level 1** | 76 | Arrays, Math, Strings |
 | **Level 2** | 9 | Bit Manipulation, Math, Recursion, Strings |
-| **Topic Practice** | 16 | Arrays, Basics, General, Math, Recursion |
+| **Topic Practice** | 17 | Arrays, Basics, General, Math, Recursion, Strings |
 
 ### Languages Breakdown
 
-- **JAVA**: 95 solutions
+- **JAVA**: 96 solutions
 - **C**: 3 solutions
 - **PYTHON3**: 3 solutions
 
@@ -24,6 +24,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-27 | [Q709 - To Lower Case Problem](./Problems/Topic-Practice/Strings/Q709-to-lower-case-problem) | Topic Practice | Strings | `Easy` | java | [View](./Problems/Topic-Practice/Strings/Q709-to-lower-case-problem) |
 | 2026-12-26 | [Q0.80 - Descending Number Triangle Pattern](./Problems/Level-1/Math/Q0.80-descending-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.80-descending-number-triangle-pattern) |
 | 2026-12-25 | [Q0.82 - Inverted Descending Number Triangle Pattern](./Problems/Level-1/Math/Q0.82-inverted-descending-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.82-inverted-descending-number-triangle-pattern) |
 | 2026-12-25 | [Q0.79 - Inverted Number Triangle Pattern](./Problems/Level-1/Math/Q0.79-inverted-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.79-inverted-number-triangle-pattern) |
@@ -48,7 +49,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-22 | [Q2235 - Add Two Integers Problem](./Problems/Level-2/Math/Q2235-add-two-integers-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q2235-add-two-integers-problem) |
 | 2026-12-22 | [Q2413 - Smallest Even Multiple Problem](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2413-smallest-even-multiple-problem) |
 | 2026-12-21 | [Q0.67 - Prime Factorization with Multiplicity](./Problems/Level-1/Math/Q0.67-prime-factorization-with-multiplicity) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.67-prime-factorization-with-multiplicity) |
-| 2026-12-21 | [Q0.75 - Inverted Right Triangle Star Pattern](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) |
 
 ## Problem Index by Level & Category
 
@@ -169,7 +169,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Topic Practice (16 Problems)</b></summary>
+<summary><b>Topic Practice (17 Problems)</b></summary>
 
 #### Arrays (3)
 
@@ -201,6 +201,10 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 #### Recursion (1)
 
 - [Q326 - Power of Three Problem](./Problems/Topic-Practice/Recursion/Q326-power-of-three-problem) — `Easy` (java)
+
+#### Strings (1)
+
+- [Q709 - To Lower Case Problem](./Problems/Topic-Practice/Strings/Q709-to-lower-case-problem) — `Easy` (java)
 
 </details>
 

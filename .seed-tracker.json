@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-26T15:09:04.315Z",
+  "lastSynced": "2026-12-27T14:26:39.902Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1895,6 +1895,26 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-26T15:09:04.315Z"
+    },
+    "Q709": {
+      "questionId": "Q709",
+      "title": "To Lower Case Problem",
+      "slug": "to-lower-case",
+      "category": "Strings",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "LCD",
+      "tags": [
+        "string",
+        "ascii",
+        "character-processing"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Strings/Q709-to-lower-case-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-27T14:26:39.902Z"
     }
   },
   "projects": {}
