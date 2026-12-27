@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-27T14:26:39.902Z",
+  "lastSynced": "2026-12-27T14:49:16.455Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1915,6 +1915,27 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-27T14:26:39.902Z"
+    },
+    "Q4121": {
+      "questionId": "Q4121",
+      "title": "Even odd",
+      "slug": "even-odd",
+      "category": "Implementation",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "CCD",
+      "tags": [
+        "Even",
+        "Odd",
+        "Modulo",
+        "Functions & Scope"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Implementation/Q4121-even-odd",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-27T14:49:16.455Z"
     }
   },
   "projects": {}
