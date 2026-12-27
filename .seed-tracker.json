@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-27T14:57:41.246Z",
+  "lastSynced": "2026-12-27T15:02:32.402Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1954,6 +1954,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-27T14:57:41.246Z"
+    },
+    "Q0.165": {
+      "questionId": "Q0.165",
+      "title": "Print Digits in Reverse Order",
+      "slug": "basic-level-0-number-crunching-4",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.165-print-digits-in-reverse-order",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-27T15:02:32.402Z"
     }
   },
   "projects": {}
