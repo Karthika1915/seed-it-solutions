@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-27T15:08:01.441Z",
+  "lastSynced": "2026-12-27T15:10:56.882Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -1992,6 +1992,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-27T15:08:01.441Z"
+    },
+    "Q0.167": {
+      "questionId": "Q0.167",
+      "title": "Print Even Digits in Reverse Order",
+      "slug": "basic-level-0-number-crunching-6",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.167-print-even-digits-in-reverse-order",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-27T15:10:56.882Z"
     }
   },
   "projects": {}
