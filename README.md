@@ -4,19 +4,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-107%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-81-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-23-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-108%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-81-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-24-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
 | **Level 1** | 79 | Arrays, Math, Strings |
-| **Level 2** | 9 | Bit Manipulation, Math, Recursion, Strings |
+| **Level 2** | 10 | Bit Manipulation, Math, Recursion, Strings |
 | **Topic Practice** | 19 | Arrays, Basics, General, Implementation, Math, Recursion, Strings |
 
 ### Languages Breakdown
 
-- **JAVA**: 101 solutions
+- **JAVA**: 102 solutions
 - **C**: 3 solutions
 - **PYTHON3**: 3 solutions
 
@@ -24,6 +24,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-28 | [Q771 - Jewels and Stones Problem](./Problems/Level-2/Strings/Q771-jewels-and-stones-problem) | Level 2 | Strings | `Easy` | java | [View](./Problems/Level-2/Strings/Q771-jewels-and-stones-problem) |
 | 2026-12-27 | [Q0.167 - Print Even Digits in Reverse Order](./Problems/Level-1/Math/Q0.167-print-even-digits-in-reverse-order) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.167-print-even-digits-in-reverse-order) |
 | 2026-12-27 | [Q0.166 - Reverse Digits of a Number](./Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number) |
 | 2026-12-27 | [Q0.165 - Print Digits in Reverse Order](./Problems/Level-1/Math/Q0.165-print-digits-in-reverse-order) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.165-print-digits-in-reverse-order) |
@@ -48,7 +49,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-23 | [Q412 - Fizz Buzz Problem](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) | Level 2 | Strings | `Easy` | java | [View](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) |
 | 2026-12-23 | [Q2520 - Calculate the Count of the Digits That Divide a Number](./Problems/Topic-Practice/Math/Q2520-calculate-the-count-of-the-digits-that-divide-a-number) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2520-calculate-the-count-of-the-digits-that-divide-a-number) |
 | 2026-12-23 | [Q2544 - Alternating Digit Sum Problem](./Problems/Topic-Practice/Math/Q2544-alternating-digit-sum-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2544-alternating-digit-sum-problem) |
-| 2026-12-22 | [Q1281 - Subtract the Product and Sum of Digits of an Integer Problem](./Problems/Topic-Practice/Math/Q1281-subtract-the-product-and-sum-of-digits-of-an-integer-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q1281-subtract-the-product-and-sum-of-digits-of-an-integer-problem) |
 
 ## Problem Index by Level & Category
 
@@ -146,7 +146,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Level 2 (9 Problems)</b></summary>
+<summary><b>Level 2 (10 Problems)</b></summary>
 
 #### Bit Manipulation (1)
 
@@ -165,9 +165,10 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q231 - Power of Two Problem](./Problems/Level-2/Recursion/Q231-power-of-two-problem) — `Easy` (java)
 - [Q342 - Power of Four Problem](./Problems/Level-2/Recursion/Q342-power-of-four-problem) — `Easy` (java)
 
-#### Strings (1)
+#### Strings (2)
 
 - [Q412 - Fizz Buzz Problem](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) — `Easy` (java)
+- [Q771 - Jewels and Stones Problem](./Problems/Level-2/Strings/Q771-jewels-and-stones-problem) — `Easy` (java)
 
 </details>
 

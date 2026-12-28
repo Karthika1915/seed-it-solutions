@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-27T15:11:17.629Z",
+  "lastSynced": "2026-12-28T13:49:44.069Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2011,6 +2011,26 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-27T15:11:17.629Z"
+    },
+    "Q771": {
+      "questionId": "Q771",
+      "title": "Jewels and Stones Problem",
+      "slug": "jewels-and-stones",
+      "category": "Strings",
+      "difficulty": "Easy",
+      "level": 2,
+      "qbCategory": "LCD",
+      "tags": [
+        "hash-table",
+        "string",
+        "set"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-2/Strings/Q771-jewels-and-stones-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-28T13:49:44.069Z"
     }
   },
   "projects": {}
