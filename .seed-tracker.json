@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-28T14:04:36.676Z",
+  "lastSynced": "2026-12-28T14:07:58.761Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2069,6 +2069,24 @@
         "c"
       ],
       "lastSolvedAt": "2026-12-28T14:04:36.676Z"
+    },
+    "Q2652": {
+      "questionId": "Q2652",
+      "title": "Sum Multiples Problem",
+      "slug": "sum-multiples",
+      "category": "Math",
+      "difficulty": "Easy",
+      "level": null,
+      "qbCategory": "LCD",
+      "tags": [
+        "math"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Topic-Practice/Math/Q2652-sum-multiples-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-28T14:07:58.761Z"
     }
   },
   "projects": {}
