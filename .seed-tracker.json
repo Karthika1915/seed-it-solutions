@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-28T13:49:44.069Z",
+  "lastSynced": "2026-12-28T14:01:21.869Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2031,6 +2031,26 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-28T13:49:44.069Z"
+    },
+    "Q70": {
+      "questionId": "Q70",
+      "title": "Climbing Stairs Problem",
+      "slug": "climbing-stairs",
+      "category": "Dynamic Programming",
+      "difficulty": "Easy",
+      "level": 2,
+      "qbCategory": "LCD",
+      "tags": [
+        "math",
+        "dynamic-programming",
+        "memoization"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-2/Dynamic-Programming/Q70-climbing-stairs-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-28T14:01:21.869Z"
     }
   },
   "projects": {}
