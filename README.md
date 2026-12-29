@@ -4,19 +4,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-112%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-82-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-27-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-113%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-83-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-27-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 80 | Arrays, Math, Strings |
+| **Level 1** | 81 | Arrays, Math, Strings |
 | **Level 2** | 11 | Bit Manipulation, Dynamic Programming, Math, Recursion, Strings |
 | **Topic Practice** | 21 | Arrays, Basics, General, Implementation, Math, Recursion, Strings |
 
 ### Languages Breakdown
 
-- **JAVA**: 105 solutions
+- **JAVA**: 106 solutions
 - **C**: 4 solutions
 - **PYTHON3**: 3 solutions
 
@@ -24,6 +24,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-29 | [Q0.162 - Count Number of Digits](./Problems/Level-1/Math/Q0.162-count-number-of-digits) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.162-count-number-of-digits) |
 | 2026-12-29 | [Q0.169 - Sum of Factorials of Digits](./Problems/Level-1/Math/Q0.169-sum-of-factorials-of-digits) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.169-sum-of-factorials-of-digits) |
 | 2026-12-28 | [Q2652 - Sum Multiples Problem](./Problems/Topic-Practice/Math/Q2652-sum-multiples-problem) | Topic Practice | Math | `Easy` | java | [View](./Problems/Topic-Practice/Math/Q2652-sum-multiples-problem) |
 | 2026-12-28 | [Q1523 - Calculate the Count of Odd Numbers in an Interval Range](./Problems/Topic-Practice/Arrays/Q1523-calculate-the-count-of-odd-numbers-in-an-interval-range) | Topic Practice | Arrays | `Easy` | c | [View](./Problems/Topic-Practice/Arrays/Q1523-calculate-the-count-of-odd-numbers-in-an-interval-range) |
@@ -48,18 +49,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-23 | [Q4387 - Sum of Array elements](./Problems/Topic-Practice/Arrays/Q4387-sum-of-array-elements) | Topic Practice | Arrays | `Easy` | java | [View](./Problems/Topic-Practice/Arrays/Q4387-sum-of-array-elements) |
 | 2026-12-23 | [Q258 - Add Digits Problem](./Problems/Level-2/Math/Q258-add-digits-problem) | Level 2 | Math | `Easy` | c | [View](./Problems/Level-2/Math/Q258-add-digits-problem) |
 | 2026-12-23 | [Q231 - Power of Two Problem](./Problems/Level-2/Recursion/Q231-power-of-two-problem) | Level 2 | Recursion | `Easy` | java | [View](./Problems/Level-2/Recursion/Q231-power-of-two-problem) |
-| 2026-12-23 | [Q342 - Power of Four Problem](./Problems/Level-2/Recursion/Q342-power-of-four-problem) | Level 2 | Recursion | `Easy` | java | [View](./Problems/Level-2/Recursion/Q342-power-of-four-problem) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (80 Problems)</b></summary>
+<summary><b>Level 1 (81 Problems)</b></summary>
 
 #### Arrays (1)
 
 - [Q0.230 - Count Odd and Even Elements in Array](./Problems/Level-1/Arrays/Q0.230-count-odd-and-even-elements-in-array) — `Beginner` (java)
 
-#### Math (78)
+#### Math (79)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (java)
@@ -127,6 +127,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.79 - Inverted Number Triangle Pattern](./Problems/Level-1/Math/Q0.79-inverted-number-triangle-pattern) — `Beginner` (java)
 - [Q0.80 - Descending Number Triangle Pattern](./Problems/Level-1/Math/Q0.80-descending-number-triangle-pattern) — `Beginner` (java)
 - [Q0.82 - Inverted Descending Number Triangle Pattern](./Problems/Level-1/Math/Q0.82-inverted-descending-number-triangle-pattern) — `Beginner` (java)
+- [Q0.162 - Count Number of Digits](./Problems/Level-1/Math/Q0.162-count-number-of-digits) — `Beginner` (java)
 - [Q0.163 - Sum of Digits of a Number](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) — `Beginner` (java)
 - [Q0.164 - Product of Digits of a Number](./Problems/Level-1/Math/Q0.164-product-of-digits-of-a-number) — `Beginner` (java)
 - [Q0.165 - Print Digits in Reverse Order](./Problems/Level-1/Math/Q0.165-print-digits-in-reverse-order) — `Beginner` (java)

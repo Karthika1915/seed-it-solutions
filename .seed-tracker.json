@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-29T15:14:11.710Z",
+  "lastSynced": "2026-12-29T15:17:39.295Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2106,6 +2106,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-29T15:14:11.710Z"
+    },
+    "Q0.162": {
+      "questionId": "Q0.162",
+      "title": "Count Number of Digits",
+      "slug": "basic-level-0-number-crunching-1",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.162-count-number-of-digits",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-29T15:17:39.295Z"
     }
   },
   "projects": {}
