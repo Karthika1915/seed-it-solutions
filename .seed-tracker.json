@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-28T14:07:58.761Z",
+  "lastSynced": "2026-12-29T15:14:11.710Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2087,6 +2087,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-28T14:07:58.761Z"
+    },
+    "Q0.169": {
+      "questionId": "Q0.169",
+      "title": "Sum of Factorials of Digits",
+      "slug": "basic-level-0-number-crunching-8",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.169-sum-of-factorials-of-digits",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-29T15:14:11.710Z"
     }
   },
   "projects": {}
