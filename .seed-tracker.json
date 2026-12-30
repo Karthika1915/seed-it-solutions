@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-30T07:17:19.692Z",
+  "lastSynced": "2026-12-30T07:19:47.803Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2144,6 +2144,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-30T07:17:19.692Z"
+    },
+    "Q0.68": {
+      "questionId": "Q0.68",
+      "title": "Sum of Proper Divisors",
+      "slug": "basic-level-1-looping-7",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.68-sum-of-proper-divisors",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-30T07:19:47.803Z"
     }
   },
   "projects": {}

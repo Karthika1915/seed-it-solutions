@@ -4,19 +4,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-114%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-84-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-27-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-115%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-85-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-27-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 82 | Arrays, Math, Strings |
+| **Level 1** | 83 | Arrays, Math, Strings |
 | **Level 2** | 11 | Bit Manipulation, Dynamic Programming, Math, Recursion, Strings |
 | **Topic Practice** | 21 | Arrays, Basics, General, Implementation, Math, Recursion, Strings |
 
 ### Languages Breakdown
 
-- **JAVA**: 107 solutions
+- **JAVA**: 108 solutions
 - **C**: 4 solutions
 - **PYTHON3**: 3 solutions
 
@@ -24,6 +24,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-30 | [Q0.68 - Sum of Proper Divisors](./Problems/Level-1/Math/Q0.68-sum-of-proper-divisors) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.68-sum-of-proper-divisors) |
 | 2026-12-30 | [Q0.69 - Power Function Using Iteration](./Problems/Level-1/Math/Q0.69-power-function-using-iteration) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.69-power-function-using-iteration) |
 | 2026-12-29 | [Q0.162 - Count Number of Digits](./Problems/Level-1/Math/Q0.162-count-number-of-digits) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.162-count-number-of-digits) |
 | 2026-12-29 | [Q0.169 - Sum of Factorials of Digits](./Problems/Level-1/Math/Q0.169-sum-of-factorials-of-digits) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.169-sum-of-factorials-of-digits) |
@@ -48,18 +49,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-24 | [Q3099 - Harshad Number Problem](./Problems/Topic-Practice/Math/Q3099-harshad-number-problem) | Topic Practice | Math | `Easy` | c | [View](./Problems/Topic-Practice/Math/Q3099-harshad-number-problem) |
 | 2026-12-24 | [Q263 - Ugly Number Problem](./Problems/Level-2/Math/Q263-ugly-number-problem) | Level 2 | Math | `Easy` | java | [View](./Problems/Level-2/Math/Q263-ugly-number-problem) |
 | 2026-12-23 | [Q4387 - Sum of Array elements](./Problems/Topic-Practice/Arrays/Q4387-sum-of-array-elements) | Topic Practice | Arrays | `Easy` | java | [View](./Problems/Topic-Practice/Arrays/Q4387-sum-of-array-elements) |
-| 2026-12-23 | [Q258 - Add Digits Problem](./Problems/Level-2/Math/Q258-add-digits-problem) | Level 2 | Math | `Easy` | c | [View](./Problems/Level-2/Math/Q258-add-digits-problem) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (82 Problems)</b></summary>
+<summary><b>Level 1 (83 Problems)</b></summary>
 
 #### Arrays (1)
 
 - [Q0.230 - Count Odd and Even Elements in Array](./Problems/Level-1/Arrays/Q0.230-count-odd-and-even-elements-in-array) — `Beginner` (java)
 
-#### Math (80)
+#### Math (81)
 
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (java)
 - [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) — `Beginner` (java)
@@ -119,6 +119,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.65 - Print Lowercase Alphabet N Times](./Problems/Level-1/Math/Q0.65-print-lowercase-alphabet-n-times) — `Beginner` (java)
 - [Q0.66 - Count Factors of a Number](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) — `Beginner` (java)
 - [Q0.67 - Prime Factorization with Multiplicity](./Problems/Level-1/Math/Q0.67-prime-factorization-with-multiplicity) — `Beginner` (java)
+- [Q0.68 - Sum of Proper Divisors](./Problems/Level-1/Math/Q0.68-sum-of-proper-divisors) — `Beginner` (java)
 - [Q0.69 - Power Function Using Iteration](./Problems/Level-1/Math/Q0.69-power-function-using-iteration) — `Beginner` (java)
 - [Q0.74 - Right Angled Triangle Star Pattern](./Problems/Level-1/Math/Q0.74-right-angled-triangle-star-pattern) — `Beginner` (java)
 - [Q0.75 - Inverted Right Triangle Star Pattern](./Problems/Level-1/Math/Q0.75-inverted-right-triangle-star-pattern) — `Beginner` (java)
