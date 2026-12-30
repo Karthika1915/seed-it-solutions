@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-29T15:17:39.295Z",
+  "lastSynced": "2026-12-30T07:17:19.692Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2125,6 +2125,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-29T15:17:39.295Z"
+    },
+    "Q0.69": {
+      "questionId": "Q0.69",
+      "title": "Power Function Using Iteration",
+      "slug": "basic-level-1-looping-8",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.69-power-function-using-iteration",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-30T07:17:19.692Z"
     }
   },
   "projects": {}
