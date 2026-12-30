@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-30T07:19:47.803Z",
+  "lastSynced": "2026-12-30T07:32:47.576Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2163,6 +2163,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-30T07:19:47.803Z"
+    },
+    "Q0.70": {
+      "questionId": "Q0.70",
+      "title": "Running Min, Max, Sum and Average Until Sentinel",
+      "slug": "basic-level-1-looping-9",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.70-running-min-max-sum-and-average-until-sentinel",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-30T07:32:47.576Z"
     }
   },
   "projects": {}
