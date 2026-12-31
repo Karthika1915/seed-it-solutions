@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-31T14:10:11.872Z",
+  "lastSynced": "2026-12-31T14:14:33.629Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2220,6 +2220,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-31T14:10:11.872Z"
+    },
+    "Q0.256": {
+      "questionId": "Q0.256",
+      "title": "Reverse a String",
+      "slug": "basic-level-0-strings-5",
+      "category": "Strings",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Strings/Q0.256-reverse-a-string",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-31T14:14:33.629Z"
     }
   },
   "projects": {}
