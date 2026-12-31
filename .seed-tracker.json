@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-31T14:14:33.629Z",
+  "lastSynced": "2026-12-31T14:20:07.394Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2239,6 +2239,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-31T14:14:33.629Z"
+    },
+    "Q0.257": {
+      "questionId": "Q0.257",
+      "title": "Check if Two Strings are Identical",
+      "slug": "basic-level-0-strings-6",
+      "category": "Strings",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Strings/Q0.257-check-if-two-strings-are-identical",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-31T14:20:07.394Z"
     }
   },
   "projects": {}
