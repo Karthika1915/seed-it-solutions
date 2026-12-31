@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-31T14:20:07.394Z",
+  "lastSynced": "2026-12-31T14:22:43.823Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2258,6 +2258,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-31T14:20:07.394Z"
+    },
+    "Q0.258": {
+      "questionId": "Q0.258",
+      "title": "Copy String to Another String",
+      "slug": "basic-level-0-strings-7",
+      "category": "Strings",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Strings/Q0.258-copy-string-to-another-string",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-31T14:22:43.823Z"
     }
   },
   "projects": {}

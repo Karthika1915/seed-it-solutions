@@ -4,19 +4,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-120%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-90-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-27-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-121%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-91-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-27-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 88 | Arrays, Math, Strings |
+| **Level 1** | 89 | Arrays, Math, Strings |
 | **Level 2** | 11 | Bit Manipulation, Dynamic Programming, Math, Recursion, Strings |
 | **Topic Practice** | 21 | Arrays, Basics, General, Implementation, Math, Recursion, Strings |
 
 ### Languages Breakdown
 
-- **JAVA**: 113 solutions
+- **JAVA**: 114 solutions
 - **C**: 4 solutions
 - **PYTHON3**: 3 solutions
 
@@ -24,6 +24,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-31 | [Q0.258 - Copy String to Another String](./Problems/Level-1/Strings/Q0.258-copy-string-to-another-string) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.258-copy-string-to-another-string) |
 | 2026-12-31 | [Q0.257 - Check if Two Strings are Identical](./Problems/Level-1/Strings/Q0.257-check-if-two-strings-are-identical) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.257-check-if-two-strings-are-identical) |
 | 2026-12-31 | [Q0.256 - Reverse a String](./Problems/Level-1/Strings/Q0.256-reverse-a-string) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.256-reverse-a-string) |
 | 2026-12-31 | [Q0.255 - Length of String](./Problems/Level-1/Strings/Q0.255-length-of-string) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.255-length-of-string) |
@@ -48,12 +49,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-25 | [Q0.79 - Inverted Number Triangle Pattern](./Problems/Level-1/Math/Q0.79-inverted-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.79-inverted-number-triangle-pattern) |
 | 2026-12-25 | [Q0.78 - Inverted Reverse Number Triangle Pattern](./Problems/Level-1/Math/Q0.78-inverted-reverse-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.78-inverted-reverse-number-triangle-pattern) |
 | 2026-12-25 | [Q0.76 - Consecutive Number Triangle Pattern](./Problems/Level-1/Math/Q0.76-consecutive-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.76-consecutive-number-triangle-pattern) |
-| 2026-12-25 | [Q0.77 - Reverse Number Triangle Pattern](./Problems/Level-1/Math/Q0.77-reverse-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.77-reverse-number-triangle-pattern) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (88 Problems)</b></summary>
+<summary><b>Level 1 (89 Problems)</b></summary>
 
 #### Arrays (1)
 
@@ -144,12 +144,13 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.290 - Armstrong Number Check](./Problems/Level-1/Math/Q0.290-armstrong-number-check) — `Beginner` (java)
 - [Q0.291 - Niven / Harshad Number Divisibility](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) — `Beginner` (java)
 
-#### Strings (5)
+#### Strings (6)
 
 - [Q0.252 - Read and Print String](./Problems/Level-1/Strings/Q0.252-read-and-print-string) — `Beginner` (java)
 - [Q0.255 - Length of String](./Problems/Level-1/Strings/Q0.255-length-of-string) — `Beginner` (java)
 - [Q0.256 - Reverse a String](./Problems/Level-1/Strings/Q0.256-reverse-a-string) — `Beginner` (java)
 - [Q0.257 - Check if Two Strings are Identical](./Problems/Level-1/Strings/Q0.257-check-if-two-strings-are-identical) — `Beginner` (java)
+- [Q0.258 - Copy String to Another String](./Problems/Level-1/Strings/Q0.258-copy-string-to-another-string) — `Beginner` (java)
 - [Q0.260 - Check String Palindrome](./Problems/Level-1/Strings/Q0.260-check-string-palindrome) — `Beginner` (java)
 
 </details>
