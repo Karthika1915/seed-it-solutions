@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-31T14:22:43.823Z",
+  "lastSynced": "2026-12-31T14:44:50.929Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2277,6 +2277,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-31T14:22:43.823Z"
+    },
+    "Q0.263": {
+      "questionId": "Q0.263",
+      "title": "String Copy",
+      "slug": "basic-level-1-strings-2",
+      "category": "Strings",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Strings/Q0.263-string-copy",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-31T14:44:50.929Z"
     }
   },
   "projects": {}
