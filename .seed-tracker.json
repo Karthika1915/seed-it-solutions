@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-31T14:08:40.074Z",
+  "lastSynced": "2026-12-31T14:10:11.872Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2201,6 +2201,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-31T14:08:40.074Z"
+    },
+    "Q0.255": {
+      "questionId": "Q0.255",
+      "title": "Length of String",
+      "slug": "basic-level-0-strings-4",
+      "category": "Strings",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Strings/Q0.255-length-of-string",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-31T14:10:11.872Z"
     }
   },
   "projects": {}
