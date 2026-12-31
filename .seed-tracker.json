@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-30T07:32:47.576Z",
+  "lastSynced": "2026-12-31T14:08:40.074Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2182,6 +2182,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-30T07:32:47.576Z"
+    },
+    "Q0.252": {
+      "questionId": "Q0.252",
+      "title": "Read and Print String",
+      "slug": "basic-level-0-strings-1",
+      "category": "Strings",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Strings/Q0.252-read-and-print-string",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-31T14:08:40.074Z"
     }
   },
   "projects": {}
