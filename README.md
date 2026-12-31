@@ -4,19 +4,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-123%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-93-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-27-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-124%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-93-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-28-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
 | **Level 1** | 91 | Arrays, Math, Strings |
-| **Level 2** | 11 | Bit Manipulation, Dynamic Programming, Math, Recursion, Strings |
+| **Level 2** | 12 | Bit Manipulation, Dynamic Programming, Math, Recursion, Strings |
 | **Topic Practice** | 21 | Arrays, Basics, General, Implementation, Math, Recursion, Strings |
 
 ### Languages Breakdown
 
-- **JAVA**: 116 solutions
+- **JAVA**: 117 solutions
 - **C**: 4 solutions
 - **PYTHON3**: 3 solutions
 
@@ -24,6 +24,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-31 | [Q1108 - Defanging an IP Address Problem](./Problems/Level-2/Strings/Q1108-defanging-an-ip-address-problem) | Level 2 | Strings | `Easy` | java | [View](./Problems/Level-2/Strings/Q1108-defanging-an-ip-address-problem) |
 | 2026-12-31 | [Q0.264 - Concatenate Two Strings with Space](./Problems/Level-1/Strings/Q0.264-concatenate-two-strings-with-space) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.264-concatenate-two-strings-with-space) |
 | 2026-12-31 | [Q0.263 - String Copy](./Problems/Level-1/Strings/Q0.263-string-copy) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.263-string-copy) |
 | 2026-12-31 | [Q0.258 - Copy String to Another String](./Problems/Level-1/Strings/Q0.258-copy-string-to-another-string) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.258-copy-string-to-another-string) |
@@ -48,7 +49,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-27 | [Q709 - To Lower Case Problem](./Problems/Topic-Practice/Strings/Q709-to-lower-case-problem) | Topic Practice | Strings | `Easy` | java | [View](./Problems/Topic-Practice/Strings/Q709-to-lower-case-problem) |
 | 2026-12-26 | [Q0.80 - Descending Number Triangle Pattern](./Problems/Level-1/Math/Q0.80-descending-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.80-descending-number-triangle-pattern) |
 | 2026-12-25 | [Q0.82 - Inverted Descending Number Triangle Pattern](./Problems/Level-1/Math/Q0.82-inverted-descending-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.82-inverted-descending-number-triangle-pattern) |
-| 2026-12-25 | [Q0.79 - Inverted Number Triangle Pattern](./Problems/Level-1/Math/Q0.79-inverted-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.79-inverted-number-triangle-pattern) |
 
 ## Problem Index by Level & Category
 
@@ -158,7 +158,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Level 2 (11 Problems)</b></summary>
+<summary><b>Level 2 (12 Problems)</b></summary>
 
 #### Bit Manipulation (1)
 
@@ -181,10 +181,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q231 - Power of Two Problem](./Problems/Level-2/Recursion/Q231-power-of-two-problem) — `Easy` (java)
 - [Q342 - Power of Four Problem](./Problems/Level-2/Recursion/Q342-power-of-four-problem) — `Easy` (java)
 
-#### Strings (2)
+#### Strings (3)
 
 - [Q412 - Fizz Buzz Problem](./Problems/Level-2/Strings/Q412-fizz-buzz-problem) — `Easy` (java)
 - [Q771 - Jewels and Stones Problem](./Problems/Level-2/Strings/Q771-jewels-and-stones-problem) — `Easy` (java)
+- [Q1108 - Defanging an IP Address Problem](./Problems/Level-2/Strings/Q1108-defanging-an-ip-address-problem) — `Easy` (java)
 
 </details>
 

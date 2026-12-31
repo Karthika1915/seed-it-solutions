@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-31T14:48:22.509Z",
+  "lastSynced": "2026-12-31T14:54:58.799Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2315,6 +2315,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-31T14:48:22.509Z"
+    },
+    "Q1108": {
+      "questionId": "Q1108",
+      "title": "Defanging an IP Address Problem",
+      "slug": "defanging-an-ip-address",
+      "category": "Strings",
+      "difficulty": "Easy",
+      "level": 2,
+      "qbCategory": "LCD",
+      "tags": [
+        "string",
+        "string-manipulation"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-2/Strings/Q1108-defanging-an-ip-address-problem",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2026-12-31T14:54:58.799Z"
     }
   },
   "projects": {}
