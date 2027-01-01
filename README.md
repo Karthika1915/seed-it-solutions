@@ -4,19 +4,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-127%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-96-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-28-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-128%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-97-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-28-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 94 | Arrays, Math, Strings |
+| **Level 1** | 95 | Arrays, Math, Strings |
 | **Level 2** | 12 | Bit Manipulation, Dynamic Programming, Math, Recursion, Strings |
 | **Topic Practice** | 21 | Arrays, Basics, General, Implementation, Math, Recursion, Strings |
 
 ### Languages Breakdown
 
-- **JAVA**: 120 solutions
+- **JAVA**: 121 solutions
 - **C**: 4 solutions
 - **PYTHON3**: 3 solutions
 
@@ -24,6 +24,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-01 | [Q0.269 - Most Frequent Character in String](./Problems/Level-1/Strings/Q0.269-most-frequent-character-in-string) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.269-most-frequent-character-in-string) |
 | 2027-01-01 | [Q0.268 - Swap First and Last Words in Sentence](./Problems/Level-1/Strings/Q0.268-swap-first-and-last-words-in-sentence) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.268-swap-first-and-last-words-in-sentence) |
 | 2027-01-01 | [Q0.267 - Swap Two Strings](./Problems/Level-1/Strings/Q0.267-swap-two-strings) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.267-swap-two-strings) |
 | 2027-01-01 | [Q0.266 - Count Number of Words in String](./Problems/Level-1/Strings/Q0.266-count-number-of-words-in-string) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.266-count-number-of-words-in-string) |
@@ -48,12 +49,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-27 | [Q0.166 - Reverse Digits of a Number](./Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number) |
 | 2026-12-27 | [Q0.165 - Print Digits in Reverse Order](./Problems/Level-1/Math/Q0.165-print-digits-in-reverse-order) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.165-print-digits-in-reverse-order) |
 | 2026-12-27 | [Q163 - Sum of Digits](./Problems/Topic-Practice/Math/Q163-sum-of-digits) | Topic Practice | Math | `Beginner` | java | [View](./Problems/Topic-Practice/Math/Q163-sum-of-digits) |
-| 2026-12-27 | [Q4121 - Even odd](./Problems/Topic-Practice/Implementation/Q4121-even-odd) | Topic Practice | Implementation | `Easy` | java | [View](./Problems/Topic-Practice/Implementation/Q4121-even-odd) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (94 Problems)</b></summary>
+<summary><b>Level 1 (95 Problems)</b></summary>
 
 #### Arrays (1)
 
@@ -144,7 +144,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.290 - Armstrong Number Check](./Problems/Level-1/Math/Q0.290-armstrong-number-check) — `Beginner` (java)
 - [Q0.291 - Niven / Harshad Number Divisibility](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) — `Beginner` (java)
 
-#### Strings (11)
+#### Strings (12)
 
 - [Q0.252 - Read and Print String](./Problems/Level-1/Strings/Q0.252-read-and-print-string) — `Beginner` (java)
 - [Q0.255 - Length of String](./Problems/Level-1/Strings/Q0.255-length-of-string) — `Beginner` (java)
@@ -157,6 +157,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.266 - Count Number of Words in String](./Problems/Level-1/Strings/Q0.266-count-number-of-words-in-string) — `Beginner` (java)
 - [Q0.267 - Swap Two Strings](./Problems/Level-1/Strings/Q0.267-swap-two-strings) — `Beginner` (java)
 - [Q0.268 - Swap First and Last Words in Sentence](./Problems/Level-1/Strings/Q0.268-swap-first-and-last-words-in-sentence) — `Beginner` (java)
+- [Q0.269 - Most Frequent Character in String](./Problems/Level-1/Strings/Q0.269-most-frequent-character-in-string) — `Beginner` (java)
 
 </details>
 
