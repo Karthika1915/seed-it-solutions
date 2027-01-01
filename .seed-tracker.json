@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2027-01-01T10:19:40.417Z",
+  "lastSynced": "2027-01-01T10:28:55.592Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2372,6 +2372,25 @@
         "java"
       ],
       "lastSolvedAt": "2027-01-01T10:19:40.417Z"
+    },
+    "Q0.268": {
+      "questionId": "Q0.268",
+      "title": "Swap First and Last Words in Sentence",
+      "slug": "basic-level-1-strings-7",
+      "category": "Strings",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Strings/Q0.268-swap-first-and-last-words-in-sentence",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2027-01-01T10:28:55.592Z"
     }
   },
   "projects": {}
