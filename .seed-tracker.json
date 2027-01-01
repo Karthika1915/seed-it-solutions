@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-31T14:54:58.799Z",
+  "lastSynced": "2027-01-01T10:14:25.511Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2334,6 +2334,25 @@
         "java"
       ],
       "lastSolvedAt": "2026-12-31T14:54:58.799Z"
+    },
+    "Q0.266": {
+      "questionId": "Q0.266",
+      "title": "Count Number of Words in String",
+      "slug": "basic-level-1-strings-5",
+      "category": "Strings",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Strings/Q0.266-count-number-of-words-in-string",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2027-01-01T10:14:25.511Z"
     }
   },
   "projects": {}

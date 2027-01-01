@@ -4,19 +4,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-124%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-93-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-28-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-125%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-94-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-28-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-3-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 91 | Arrays, Math, Strings |
+| **Level 1** | 92 | Arrays, Math, Strings |
 | **Level 2** | 12 | Bit Manipulation, Dynamic Programming, Math, Recursion, Strings |
 | **Topic Practice** | 21 | Arrays, Basics, General, Implementation, Math, Recursion, Strings |
 
 ### Languages Breakdown
 
-- **JAVA**: 117 solutions
+- **JAVA**: 118 solutions
 - **C**: 4 solutions
 - **PYTHON3**: 3 solutions
 
@@ -24,6 +24,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-01 | [Q0.266 - Count Number of Words in String](./Problems/Level-1/Strings/Q0.266-count-number-of-words-in-string) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.266-count-number-of-words-in-string) |
 | 2026-12-31 | [Q1108 - Defanging an IP Address Problem](./Problems/Level-2/Strings/Q1108-defanging-an-ip-address-problem) | Level 2 | Strings | `Easy` | java | [View](./Problems/Level-2/Strings/Q1108-defanging-an-ip-address-problem) |
 | 2026-12-31 | [Q0.264 - Concatenate Two Strings with Space](./Problems/Level-1/Strings/Q0.264-concatenate-two-strings-with-space) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.264-concatenate-two-strings-with-space) |
 | 2026-12-31 | [Q0.263 - String Copy](./Problems/Level-1/Strings/Q0.263-string-copy) | Level 1 | Strings | `Beginner` | java | [View](./Problems/Level-1/Strings/Q0.263-string-copy) |
@@ -48,12 +49,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-27 | [Q4121 - Even odd](./Problems/Topic-Practice/Implementation/Q4121-even-odd) | Topic Practice | Implementation | `Easy` | java | [View](./Problems/Topic-Practice/Implementation/Q4121-even-odd) |
 | 2026-12-27 | [Q709 - To Lower Case Problem](./Problems/Topic-Practice/Strings/Q709-to-lower-case-problem) | Topic Practice | Strings | `Easy` | java | [View](./Problems/Topic-Practice/Strings/Q709-to-lower-case-problem) |
 | 2026-12-26 | [Q0.80 - Descending Number Triangle Pattern](./Problems/Level-1/Math/Q0.80-descending-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.80-descending-number-triangle-pattern) |
-| 2026-12-25 | [Q0.82 - Inverted Descending Number Triangle Pattern](./Problems/Level-1/Math/Q0.82-inverted-descending-number-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.82-inverted-descending-number-triangle-pattern) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (91 Problems)</b></summary>
+<summary><b>Level 1 (92 Problems)</b></summary>
 
 #### Arrays (1)
 
@@ -144,7 +144,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.290 - Armstrong Number Check](./Problems/Level-1/Math/Q0.290-armstrong-number-check) — `Beginner` (java)
 - [Q0.291 - Niven / Harshad Number Divisibility](./Problems/Level-1/Math/Q0.291-niven-harshad-number-divisibility) — `Beginner` (java)
 
-#### Strings (8)
+#### Strings (9)
 
 - [Q0.252 - Read and Print String](./Problems/Level-1/Strings/Q0.252-read-and-print-string) — `Beginner` (java)
 - [Q0.255 - Length of String](./Problems/Level-1/Strings/Q0.255-length-of-string) — `Beginner` (java)
@@ -154,6 +154,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.260 - Check String Palindrome](./Problems/Level-1/Strings/Q0.260-check-string-palindrome) — `Beginner` (java)
 - [Q0.263 - String Copy](./Problems/Level-1/Strings/Q0.263-string-copy) — `Beginner` (java)
 - [Q0.264 - Concatenate Two Strings with Space](./Problems/Level-1/Strings/Q0.264-concatenate-two-strings-with-space) — `Beginner` (java)
+- [Q0.266 - Count Number of Words in String](./Problems/Level-1/Strings/Q0.266-count-number-of-words-in-string) — `Beginner` (java)
 
 </details>
 
