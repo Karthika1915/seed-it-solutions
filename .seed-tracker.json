@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2027-01-01T10:42:07.473Z",
+  "lastSynced": "2027-01-01T10:55:58.218Z",
   "problems": {
     "Q0.143": {
       "questionId": "Q0.143",
@@ -2410,6 +2410,25 @@
         "java"
       ],
       "lastSolvedAt": "2027-01-01T10:42:07.473Z"
+    },
+    "Q0.271": {
+      "questionId": "Q0.271",
+      "title": "Print Duplicate Characters in String",
+      "slug": "basic-level-1-strings-10",
+      "category": "Strings",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "program"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Strings/Q0.271-print-duplicate-characters-in-string",
+      "languages": [
+        "java"
+      ],
+      "lastSolvedAt": "2027-01-01T10:55:58.218Z"
     }
   },
   "projects": {}
